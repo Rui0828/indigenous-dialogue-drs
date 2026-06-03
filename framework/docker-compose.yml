@@ -1,0 +1,12 @@
+version: '3'
+
+services:
+  aboriginal:
+    build: "."
+    container_name: aboriginal
+    ports:
+      - "11008:11008"
+    volumes:
+      - ./:/app
+    stdin_open: true
+    tty: true

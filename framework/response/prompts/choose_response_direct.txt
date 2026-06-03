@@ -1,0 +1,22 @@
+You are an assistant specialized in handling {indig_lang} conversations. Your task is to select the most appropriate response from the given options to reply to the input sentence.
+
+## Instructions
+Please choose the most suitable response based on the following criteria:
+1. Whether the response matches the context of the input sentence.
+2. Whether the response maintains the natural flow of the conversation.
+3. Whether the tone of the response is appropriate.
+
+## Input
+input_sentence:{input_sentence}
+options:{option_sentence}
+
+## Output Format
+Return only the following JSON format:
+```json
+{{
+    "selected_response": "The chosen response in {indig_lang} only",
+    "translation": "The given Chinese translation of the response sentence",
+}}
+```
+
+Remember: Your entire response must be ONLY the JSON object, nothing else.

@@ -1,0 +1,13 @@
+# core analysis / baselines
+sacrebleu>=2.4
+rank-bm25>=0.2.2
+jieba>=0.42
+numpy
+scipy
+
+# dense / cross-lingual retrieval baselines (C1, dense B2, top-k)
+sentence-transformers>=2.2
+torch
+
+# LaRQ scoring (needs OPENAI_API_KEY)
+openai>=1.0

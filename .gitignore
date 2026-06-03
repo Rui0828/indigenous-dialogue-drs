@@ -1,0 +1,24 @@
+# secrets
+.env
+*.key
+
+# reconstructed source data (klokah — do NOT commit; obtain locally per reconstruct/README.md)
+data/corpus/
+data/Deval_full/
+data/result/
+
+# run outputs
+results/
+*.log
+nohup.out
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# models / caches
+*.npy
+*.faiss
+.cache/

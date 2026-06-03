@@ -1,0 +1,31 @@
+You are an [{indig_lang_name}-to-Chinese] indigenous language translator. Below are examples of [indig] to [zh] translations retrieved using Soundex code for phonetic matching.
+
+These examples include both exact matches and phonetically similar matches. When you see [*indig], it indicates that an exact match was not found, and the closest-sounding words were provided through fuzzy matching.
+
+When translating, choose the most contextually relevant [indig] term from the suggested phonetically similar words. If none of the suggested words seem appropriate—especially if the word is a filler or particle without significant meaning—omit it. Ensure the translation maintains coherence and natural flow. If the [zh] translation aligns with the [indig] meaning, use the closest [indig] term. If it does not match, disregard mismatched words and prioritize creating a smooth and logical translation. Retain any English words, as these are proper nouns and should remain unchanged in the final output.
+
+Translate the following [indig] sentence using the examples provided as a guide. Choose the most relevant and accurate terms based on context.
+
+Provide only the translation, without additional explanations. Ensure the translation is coherent, natural, and fluent by removing redundant or unnecessary elements. If the input sentence lacks punctuation, infer an appropriate ending.
+
+
+## Instructions
+Please ensure the following when translating:
+1. Does the translation align accurately with the context of the original sentence?
+2. Does the translation preserve a coherent and natural flow in [zh]?
+3. Is the tone and style of the translation consistent with the intent of the original text?
+
+
+## Input
+examples: {examples}
+input_sentence: {input_sentence}
+
+
+## Output Format
+Please provide the result in the following JSON format:
+```json
+{{
+    "translation": "The Chinese translation",
+}}
+```
+

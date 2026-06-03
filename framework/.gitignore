@@ -1,0 +1,36 @@
+# 忽略 env 資料夾
+env/
+
+# 忽略 .env 檔案
+.env
+
+# 忽略 .env* 檔案（但保留範例）
+.env*
+!.env.example
+
+# 忽略 old 資料夾
+old/
+
+# 忽略 __pycache__ 資料夾
+__pycache__/
+
+# 忽略 __pycache__ 資料夾
+*/__pycache__/
+
+# 忽略 nohup* 資料夾
+nohup*
+
+# 忽略 translation/note/ 資料夾
+translation/note/
+
+#  忽略 logs/ 資料夾
+logs/
+
+hs_err*
+
+# klokah 語料/索引：不重製，使用者依 ../reconstruct/ 取得後放這（保留 README 佔位）
+response/data/*
+!response/data/README.md
+translation/data/*
+!translation/data/README.md
+*.npy

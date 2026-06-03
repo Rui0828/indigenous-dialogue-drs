@@ -1,0 +1,902 @@
+[
+  {
+    "input_indig": "Snminaw su pngerah da hu?",
+    "input_ch": "你碗洗好了嗎？",
+    "pseudo_input_ch": "你洗碗了嗎？",
+    "output_indig_sha256": "69b4e51e50ca29d538df118df480786ffd6e3bf3d8e491d7e006733a753fcb9f",
+    "output_ch_sha256": "7f8dae8daaf30f686e453a2c2a874e4853b9f1060ce27d2b851f3c75fe7f2e71",
+    "translation_time": 6.339253128040582,
+    "translation_cost": 0.02107
+  },
+  {
+    "input_indig": "Malu isu, pniyah su inu ka isu hu?",
+    "input_ch": "你好，你是來自哪裡的呢？",
+    "pseudo_input_ch": "你好，你從哪裡來？",
+    "output_indig_sha256": "459b0b996f1b7d18058bd1029b6a258b97c8beb6d5980ba8bc58b2ebbfbbfb30",
+    "output_ch_sha256": "bc11da01317e5226bdd369512363f45a1d15c8657a06fba6169b43ba93a1724b",
+    "translation_time": 1.3804440628737211,
+    "translation_cost": 0.019173
+  },
+  {
+    "input_indig": "Wa qmuyux ka nganguc hu?",
+    "input_ch": "外面有下雨嗎？",
+    "pseudo_input_ch": "外面有下雨嗎?",
+    "output_indig_sha256": "9e09ab88cfc49d6d35825ad98ec42c2c33364723c7023dd3a96d49946ceb35a9",
+    "output_ch_sha256": "ffe84ef78a284701fa1692aee569592f689f2ddc6de4deb18c54cc0886bd761b",
+    "translation_time": 0.0476620658300817,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Mnchuya diyax saya musa pnrhulan ka Sudu?",
+    "input_ch": "Sudu今天怎麼去教會的？",
+    "pseudo_input_ch": "Sudu你今天怎麼去教會？",
+    "output_indig_sha256": "9a1d0191f92fffe73e14e316fea57e3d10403c28dc7e3d094f76896b90d5fb4a",
+    "output_ch_sha256": "6a4236381e15738d1705dcb00a0f9b6c606f85e885c5de90df93e1a5b57cd128",
+    "translation_time": 4.472138375043869,
+    "translation_cost": 0.023778
+  },
+  {
+    "input_indig": "Piya patas hidaw ka saya?",
+    "input_ch": "請問現在幾點了？",
+    "pseudo_input_ch": "現在是幾點鐘？",
+    "output_indig_sha256": "83701b18b28e1697d556d43de330da3d624d81083bb21d1c9cb3fa4bad883d6e",
+    "output_ch_sha256": "6721b5d6f5c16e6673f9fce961e348cdb2f3eba4a2897efdc8ca79f469494185",
+    "translation_time": 0.8532193400897086,
+    "translation_cost": 0.001445
+  },
+  {
+    "input_indig": "Malu ku knbarux ingpic su?",
+    "input_ch": "可以借我筆嗎？",
+    "pseudo_input_ch": "我可以借你的筆嗎？",
+    "output_indig_sha256": "ae9f58b2643d28bf15f14ae0778f0a6782a59e691793edc60bef7193d36ae25a",
+    "output_ch_sha256": "a5abe9e7876a1f662525e7222348de54ddb55ef0d497b697964aa2b53a201836",
+    "translation_time": 1.6606043251231313,
+    "translation_cost": 0.021155
+  },
+  {
+    "input_indig": "Tduwa kbrxi ku ssurus haw?",
+    "input_ch": "可以借我橡皮擦嗎？",
+    "pseudo_input_ch": "我可以借橡皮擦嗎？",
+    "output_indig_sha256": "a51e1e9c324eb9bd8aa0399d2c5a6a863528e91a7077f75930127962a38167f0",
+    "output_ch_sha256": "3adb3a5f975a475f15e7ebb7c345344063751570549de309ca63342ba1243db7",
+    "translation_time": 6.182520849164575,
+    "translation_cost": 0.01746
+  },
+  {
+    "input_indig": "Mnkan su manu ka mrbu?",
+    "input_ch": "你早餐吃了什麼？",
+    "pseudo_input_ch": "你早餐吃了什麼?",
+    "output_indig_sha256": "627f80eb847aa502f9a49797734201a4e887cc84378114b3488576c2bbbc7b5b",
+    "output_ch_sha256": "71e1a155a3a7a70a62db96407f176167b3ad7e61efa4be2dd103be7b8a86fe80",
+    "translation_time": 0.04947773367166519,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Wa su inu ka saya hu?",
+    "input_ch": "你現在在哪裡呢？",
+    "pseudo_input_ch": "你現在在哪裡？",
+    "output_indig_sha256": "da910807aefee7a22fb9e7cddc52343087bc8b7e19ec3b161d8af9e8640398b0",
+    "output_ch_sha256": "89c2a25dae386cb432c2ebf23235cc36238dfa1948fa80d61dc5065e53350eb9",
+    "translation_time": 1.010568788740784,
+    "translation_cost": 0.011773
+  },
+  {
+    "input_indig": "Niqan manu tduwa ekan hini yamu hu?",
+    "input_ch": "你們這裡有什麼可以吃的嗎？",
+    "pseudo_input_ch": "你們在這裡可以吃什麼嗎？",
+    "output_indig_sha256": "150e11343a159a6106b1a8e020f7a9b96670d330c530e6da62b8aa5c403f4f32",
+    "output_ch_sha256": "a830218c57aef4234194992faee53ab47697c79338a0a9e4b4ba936d6095abc8",
+    "translation_time": 1.002735829912126,
+    "translation_cost": 0.001655
+  },
+  {
+    "input_indig": "Manu kluwan lukus tduwa?",
+    "input_ch": "有什麼顏色的衣服可以選擇？",
+    "pseudo_input_ch": "衣服可以是什麼顏色？",
+    "output_indig_sha256": "8f92e0aabe3ae34283a5425c14e9b6faaad4ea0c6d4c8ed3901bd4949640a932",
+    "output_ch_sha256": "223fa6e36d572161e63eedb6e60dcbb6768508462014c68a811d8437ef76bbf6",
+    "translation_time": 0.9240008471533656,
+    "translation_cost": 0.001463
+  },
+  {
+    "input_indig": "Tduwa ku tlung hini hu?",
+    "input_ch": "我可以坐這裡嗎？",
+    "pseudo_input_ch": "我可以坐在這裡嗎？",
+    "output_indig_sha256": "a75832bcd9f2e11c834cea59a37ffc72688425e65c11846636f15074ed500715",
+    "output_ch_sha256": "c9bbbb8cd4cc2e2dad046d4da4d1c2574c3c31b1f84c9cd85098a96d3e545186",
+    "translation_time": 1.1171349990181625,
+    "translation_cost": 0.012153
+  },
+  {
+    "input_indig": "Wa qmpah manu ka tama su?",
+    "input_ch": "你爸爸做什麼工作的？",
+    "pseudo_input_ch": "你的爸爸從事什麼工作?",
+    "output_indig_sha256": "eb2a68ac8fb26c154b103bbb8c3c3a2ec6601df82ec4cc2fab0b291166f3298e",
+    "output_ch_sha256": "1257ab906e5ae84f21cc8755ff8798818a887f272dc2713854a5d01c10060494",
+    "translation_time": 0.04938445892184973,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Malu uqun ka hiyi pnwalang ni hu?",
+    "input_ch": "這水果好吃嗎？",
+    "pseudo_input_ch": "這水果好吃嗎？",
+    "output_indig_sha256": "73fc396ba83e6c363ecd090af616621c3791d6a3efd8df61411d41d14f9efbb0",
+    "output_ch_sha256": "5c4c36ea50fbdb70e9b8e7f6e679ed8eccae86e7a4f7e80e2589c1b53c39416e",
+    "translation_time": 1.5757463029585779,
+    "translation_cost": 0.028523
+  },
+  {
+    "input_indig": "Piya knkawas su da?",
+    "input_ch": "你幾歲了？",
+    "pseudo_input_ch": "你幾歲了？",
+    "output_indig_sha256": "47f7f5e8c3439fa2b09401216dc864868c8eaa40abdbbd73d7fdae3a31f9aeec",
+    "output_ch_sha256": "383eb0ede76c1e7e5864791f06a13b9c94988141b4c763f6ef3afed7a34e94e2",
+    "translation_time": 0.05041301902383566,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Bubu rudan, mqaras diyax pntingan!",
+    "input_ch": "阿嬤，生日快樂！",
+    "pseudo_input_ch": "祖母，生日快樂！",
+    "output_indig_sha256": "eea485b2d0b35d3f261f5a167695b5abfddb73a3c132e2121da245a4e5de4dc2",
+    "output_ch_sha256": "1c20781f1414a90ee0f90697c5df6590e61e50277b15e3200ff3920b41a9f4fc",
+    "translation_time": 6.1858910718001425,
+    "translation_cost": 0.0016
+  },
+  {
+    "input_indig": "Cemhungi yaku madas ssurus da, tduwa kbrxi ku kingal haw?",
+    "input_ch": "我忘記帶橡皮擦了，可以借我一下嗎？",
+    "pseudo_input_ch": "我忘記帶橡皮擦了，可以借我一個嗎？",
+    "output_indig_sha256": "5318aead200c4ef2d5ac65835e148494a2e65f30c4df898511a525d285d67f68",
+    "output_ch_sha256": "72e015ec09d0b09b38d4f14501bf4f6216e387c7b933c8421db640f130e281d6",
+    "translation_time": 1.7223900719545782,
+    "translation_cost": 0.031152
+  },
+  {
+    "input_indig": "Ima su ka isu hu ?",
+    "input_ch": "請問你是誰？",
+    "pseudo_input_ch": "請問你是誰？",
+    "output_indig_sha256": "c60b08a57843d7ae67dc79a690e78f2bf4535229bedca538504005022b744fa2",
+    "output_ch_sha256": "3d69feaca7dc548e417803db678deedb6545cc8a544372e9d3c8ea32762eddfd",
+    "translation_time": 0.04728439589962363,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Piya knkawas su da?",
+    "input_ch": "你幾歲了？",
+    "pseudo_input_ch": "你幾歲了？",
+    "output_indig_sha256": "c0fe44c3bc6b0df906ed2287b858abc640a1d3ece7f4a611b3332d9e39c5ddd2",
+    "output_ch_sha256": "383eb0ede76c1e7e5864791f06a13b9c94988141b4c763f6ef3afed7a34e94e2",
+    "translation_time": 0.04101606924086809,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Wa inu ka bubu wada?",
+    "input_ch": "媽媽去哪裡了？",
+    "pseudo_input_ch": "你媽媽去了哪裡？",
+    "output_indig_sha256": "afc1bd09a68925b6afaa641b88bce3f28ee4818c9b1c41fd587c4097964bdc14",
+    "output_ch_sha256": "61b2a587eda973b4b27dadab06ffa0a626ae2caae2c3bfc4e8d8c16e1f870e09",
+    "translation_time": 1.0380225414410233,
+    "translation_cost": 0.006473
+  },
+  {
+    "input_indig": "Qita su diyax saya karac kluwan hu?",
+    "input_ch": "你今天看到天空的顏色嗎？",
+    "pseudo_input_ch": "今天的天空是什麼顏色？",
+    "output_indig_sha256": "c6c5c41d1f3286b5358ad7d34d7ea43d517db29e5d830f9a4f52e924178bc308",
+    "output_ch_sha256": "20033f6e4f424965087a98daa79a5ab12dc26d94a4f18802afca70965a30535a",
+    "translation_time": 1.2833119900897145,
+    "translation_cost": 0.012305
+  },
+  {
+    "input_indig": "Hmuya ka karac diyax saya?",
+    "input_ch": "今天天氣怎麼樣？",
+    "pseudo_input_ch": "今天天氣怎麼樣?",
+    "output_indig_sha256": "3bae847920530a3d5b1aa7bd9d3d8950bf393d307ff09e28e25bfc867137c691",
+    "output_ch_sha256": "9ec6cd734f4b4bae1bde060f0812fe14b9fe1625603e015f04d33b576fb06b9f",
+    "translation_time": 0.046475643292069435,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Niqan bunga hu?",
+    "input_ch": "請問還有地瓜嗎？",
+    "pseudo_input_ch": "有地瓜嗎？",
+    "output_indig_sha256": "d3092fafd35263ba85b80cb4bcb4fa97a9bf3d006e49bf8d8e9496c3c1255e4a",
+    "output_ch_sha256": "af0b574d89d5d6a51cdec9a18c7e903a83368fbf25f3ef11d971404502fdae0f",
+    "translation_time": 0.6923494250513613,
+    "translation_cost": 0.00123
+  },
+  {
+    "input_indig": "Hmuya ka karac diyax saya?",
+    "input_ch": "今天的天氣怎麼樣？",
+    "pseudo_input_ch": "今天天氣怎麼樣?",
+    "output_indig_sha256": "80835f2e1efeeda17846cb866035cb7e1c153d53c55119097883af4034a2cf50",
+    "output_ch_sha256": "c5fccee524c02a4d8756d89158b9802297db973543337527ba50a13a64db052c",
+    "translation_time": 0.03949444321915507,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Khnu pila ka lukus ni?",
+    "input_ch": "這件衣服多少錢？",
+    "pseudo_input_ch": "這件衣服多少錢？",
+    "output_indig_sha256": "fa4ed0f54a0a982f3336e56bbf984895bd444658df137db23c9584fdc4526afb",
+    "output_ch_sha256": "e8afc13897046aadb58a29c805b7a7676b50722ba47600bb491887deb0b43628",
+    "translation_time": 0.8718353332951665,
+    "translation_cost": 0.001493
+  },
+  {
+    "input_indig": "Risaw su cida han pa manu ka qmpah su?",
+    "input_ch": "請問您以前是做什麼工作的？",
+    "pseudo_input_ch": "請問您年輕時是做什麼的？",
+    "output_indig_sha256": "0d926eb23f8757829ef873e0005ab650096d47c6cb86de2609941ee53d68bd88",
+    "output_ch_sha256": "98e8009ae24c7cb883794f22cb37b25ac9a3dd05cae11e111feb47c48235b73e",
+    "translation_time": 1.6964158536866307,
+    "translation_cost": 0.03327
+  },
+  {
+    "input_indig": "Manu kluwan rakaw lukus niqan?",
+    "input_ch": "請問有什麼顏色的衣服？",
+    "pseudo_input_ch": "衣服有什麼顏色？",
+    "output_indig_sha256": "96861429f065ee601e2901367acdbfe17fb29e92346d78975d8e94cef1bc8845",
+    "output_ch_sha256": "34e19a4f8949bdac96fc79d43f5bb493be6b2d662c691566017fa240af294333",
+    "translation_time": 1.0158517751842737,
+    "translation_cost": 0.00146
+  },
+  {
+    "input_indig": "Ima ka hangan su?",
+    "input_ch": "請問您的名字是什麼？",
+    "pseudo_input_ch": "你叫甚麼名字?",
+    "output_indig_sha256": "cb2808640455726d313249be5c5dca4788bdaa2436e10ac2c2d3c6f62a51498e",
+    "output_ch_sha256": "2c6c50cc7b7daf8184ebf1d34aa7052cee0943bbc3e9c7496e9735c6ebcda846",
+    "translation_time": 0.05477935774251819,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Ingpic ka nisu hu?",
+    "input_ch": "這支筆是你的嗎？",
+    "pseudo_input_ch": "這是你的筆嗎？",
+    "output_indig_sha256": "1adf8cb2cda7208153ded876d51b42a9247224dafa9c9bc9608c444e59290ef6",
+    "output_ch_sha256": "14b199202a2fe2a892006a70e34c9d22886fdff36aa0419265efa406147e5ce4",
+    "translation_time": 0.919500598218292,
+    "translation_cost": 0.00156
+  },
+  {
+    "input_indig": "Malu su hu?",
+    "input_ch": "最近怎麼樣？",
+    "pseudo_input_ch": "你好嗎？",
+    "output_indig_sha256": "49daa5c2974fd5f01d7cd9a6e6c7fa0ec28c2e8aae50443a40456f3a1d3cee7b",
+    "output_ch_sha256": "4db455568baefd5f1625c39ab4390170b345a31deaeb9bd2d2aaf173c2bd28e8",
+    "translation_time": 0.155932636000216,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Niqan yamu pbari bingro hu?",
+    "input_ch": "請問你們有賣檳榔嗎？",
+    "pseudo_input_ch": "你們有賣檳榔嗎？",
+    "output_indig_sha256": "5d6b97bf51d9fc848a99c3dbddb71b2abb82ceb08d236d9584f6085bb1a3af96",
+    "output_ch_sha256": "eb5f4ab28e38a384c45c4f6f060caceb85806b925c94e6b6ac208ad38079ddf3",
+    "translation_time": 6.124355220235884,
+    "translation_cost": 0.01719
+  },
+  {
+    "input_indig": "Iya supu ta usa mkan idaw cka hidaw? Wada ku cnhungi madas pila da.",
+    "input_ch": "要不要一起去吃午餐？我忘記帶錢包了。",
+    "pseudo_input_ch": "你要不要吃午餐？我忘記帶錢了。",
+    "output_indig_sha256": "4a2fb72a08c9e57ac6609a891e54c4874cf69505970737c4b9c832e42fdd6687",
+    "output_ch_sha256": "49d07671ba82b02f81b4d6284b679d8455b6c2c3983fec9b0550b20111711380",
+    "translation_time": 1.4993550446815789,
+    "translation_cost": 0.040195
+  },
+  {
+    "input_indig": "Musa su inu?",
+    "input_ch": "你要去哪裡？",
+    "pseudo_input_ch": "你要去哪裡?",
+    "output_indig_sha256": "9ecdb42eab63b6e97346022e0c3781ec94b04cd7e8dd771b14283cbbc0958fb4",
+    "output_ch_sha256": "18e90078db9d435505523d35e75cf7b1200c26bbae9ecc6aaefdb55c60ee7410",
+    "translation_time": 0.046880725771188736,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Hmuya ka karac diyax saya?",
+    "input_ch": "今天天氣怎麼樣啊？",
+    "pseudo_input_ch": "今天天氣怎麼樣?",
+    "output_indig_sha256": "2ee8fecd800eaf43210da890b1f876b1de5bb1c4bbf6fa785af443096d97395e",
+    "output_ch_sha256": "0ac6d5192ec21d34f7d6e0b0246b06d5cbaa2600cfcbd48f2363d1e3d22e76a2",
+    "translation_time": 0.04510075505822897,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Mnusa isu inu ka ciwa hu?",
+    "input_ch": "你昨天去哪裡了？",
+    "pseudo_input_ch": "你昨天去哪裡？",
+    "output_indig_sha256": "a604023b85ee5232754545d5e1189ecbdc85f925707b87ece3b6910b0b888aed",
+    "output_ch_sha256": "ad1ecd520ce97478d168b38700a4b58e698d0074791d49291c238d4988496c99",
+    "translation_time": 0.9505017730407417,
+    "translation_cost": 0.0014
+  },
+  {
+    "input_indig": "Tnapa kisya musa Tayto ka hiya hu?",
+    "input_ch": "他是搭火車去臺東的嗎？",
+    "pseudo_input_ch": "他是搭火車去臺東嗎?",
+    "output_indig_sha256": "41f1bdfd3743532716d251321a8af1f5ab3502458d8a869ec55f320a23968a03",
+    "output_ch_sha256": "82d6c3cdbfe16f8ce540546e9c59087d517db9c0646e92b9f00a32e0e34a1f46",
+    "translation_time": 0.04655234096571803,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Piya ka madas su Guitars?",
+    "input_ch": "你那邊還有幾把吉他呢？",
+    "pseudo_input_ch": "多少吉他？",
+    "output_indig_sha256": "2fd528b7db7a8f8fb0d408d04d24588009883900a3441b56e5c61895c249e7c1",
+    "output_ch_sha256": "a575a275b13b89201437134c657f3fb8164f57f242d361808f01ff1f27a7175b",
+    "translation_time": 0.9939542170614004,
+    "translation_cost": 0.011753
+  },
+  {
+    "input_indig": "Mnkan su manu ka cka hidaw?",
+    "input_ch": "你中午吃了什麼？",
+    "pseudo_input_ch": "你午餐吃了什麼?",
+    "output_indig_sha256": "923e69e2e59d1ef9f3826eaa16c9b8e7c4aa42a8888d895dc77cbf06055921c7",
+    "output_ch_sha256": "f298b9fd2cf3b8d2778a2c9263d6cd7f8492937d21d1142de778b6ff65cdf165",
+    "translation_time": 0.05393446097150445,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Nima ka patas embanah ni?",
+    "input_ch": "這本紅色的書是誰的？",
+    "pseudo_input_ch": "這是誰的紅色書？",
+    "output_indig_sha256": "702112741f07416e80b75ac8a2cfe55b1ac4dfdc3ccff351322f63778b8f932d",
+    "output_ch_sha256": "bd65611a3db47ed7d59eb39bfcced4329626edcafbdf5ecba89c0bc0f6b253e9",
+    "translation_time": 1.0533755528740585,
+    "translation_cost": 0.006568
+  },
+  {
+    "input_indig": "Mtilux balay ka nganguc hu?",
+    "input_ch": "外面會很熱嗎？",
+    "pseudo_input_ch": "外面會很熱嗎?",
+    "output_indig_sha256": "dbf7c8f7e2034ad98374b43760173efdfafad7ddccefe24b269a43cde7779290",
+    "output_ch_sha256": "a9abbfa85ee330c89b2e8d541e4627e3fd3199a25a5cc4ec2fd6c36d5bf9f8de",
+    "translation_time": 0.047658258117735386,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Hmnuya musa sapah pyasan ka isu?",
+    "input_ch": "你平常怎麼去學校的？",
+    "pseudo_input_ch": "你平常怎麼去學校？",
+    "output_indig_sha256": "dd8e6f2de7c6d9a7c7e6a7becd457595de8ee577044b85c5079b40f452bb2762",
+    "output_ch_sha256": "dc6d906b513295dc4c000a800602f26f616bb98a7e3078df20e82a2926b59d29",
+    "translation_time": 0.923680393025279,
+    "translation_cost": 0.007028
+  },
+  {
+    "input_indig": "Sediq Tnpusu su ka isu hu?",
+    "input_ch": "請問您是原住民嗎？",
+    "pseudo_input_ch": "你是原住民嗎?",
+    "output_indig_sha256": "83c28ae74395bd4eaaa5d8d641d66c02f3a060b0c5cccea958784638506a16fa",
+    "output_ch_sha256": "ece5086e15f8b7dcf1768b92e989ba0e83ff6ea0dc94cf12acd4d6823498ece8",
+    "translation_time": 0.04931968078017235,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Yami musa nganguc mksa sediq?",
+    "input_ch": "我們出去走走吧？",
+    "pseudo_input_ch": "我們要出去走路嗎？",
+    "output_indig_sha256": "0ee1da50a15e6ab5087692fbca3e0da518a9f30096e33f02abd38854f1297c8c",
+    "output_ch_sha256": "b60cb26ceed6895bc8947a6bb8d94197af13deb4fa2a8dd424b5dbc1148d4fd2",
+    "translation_time": 0.9648795151151717,
+    "translation_cost": 0.001425
+  },
+  {
+    "input_indig": "Hmnuya su miyah ka isu?",
+    "input_ch": "你是怎麼來的？",
+    "pseudo_input_ch": "你怎麼來的?",
+    "output_indig_sha256": "b692cb2343bd61ed41a88bb9de7aaa4ec7f9313546f892389640aee069499591",
+    "output_ch_sha256": "0fa901a2967b6cbadfaec9f5bb286d1d893648b5609313b40c924522d2eb0422",
+    "translation_time": 0.07095722481608391,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Sediq namu Tmpusu Taywan ka yamu hu?",
+    "input_ch": "請問你們是台灣原住民嗎？",
+    "pseudo_input_ch": "你們是台灣的原住民嗎？",
+    "output_indig_sha256": "437c04f443929ad1cbbee2f41021b0895b4c3bbb3b22118d00ca357091a86246",
+    "output_ch_sha256": "96c9cc07a5b9b6d355d48842e39deeba5af20b66f61f6acf7f6fc0b887eafbf5",
+    "translation_time": 1.0202178587205708,
+    "translation_cost": 0.019198
+  },
+  {
+    "input_indig": "Saw knuwan yami tutuy usa qita film?",
+    "input_ch": "我們什麼時候一起去看電影呢？",
+    "pseudo_input_ch": "我們什麼時候去看電影？",
+    "output_indig_sha256": "8e40b38b038d4736fb51a4dbfd7e6788627fb03e41b78ae36e82b6aaa65e8a46",
+    "output_ch_sha256": "a259535f8f2bbd4052ab726f8cb4522aa72f5bdcc28ba731b9cef5585d8096cf",
+    "translation_time": 0.8221083106473088,
+    "translation_cost": 0.012273
+  },
+  {
+    "input_indig": "Manu qmpah na ka sediq wawa?",
+    "input_ch": "那個人是做什麼工作的？",
+    "pseudo_input_ch": "那個人的工作是什麼？",
+    "output_indig_sha256": "ef17d04d1db3b482fda8058fb13689a090fb441f3c96e081d7a8a8731d35b0f6",
+    "output_ch_sha256": "21ad59f13fb7d8412e92bc477efc076801c509928005e4ea1f40538fc15f1440",
+    "translation_time": 0.9210975328460336,
+    "translation_cost": 0.001493
+  },
+  {
+    "input_indig": "Piya knkawas su saya?",
+    "input_ch": "你現在幾歲？",
+    "pseudo_input_ch": "你幾歲？",
+    "output_indig_sha256": "144ed5a63f7149143c3d243a93624f62072bb1bd16d3d7cac522c5364a821a5a",
+    "output_ch_sha256": "60c3519473146199168c7ba5db94b608f08c912d950eee1df4bf86ca305e4caf",
+    "translation_time": 1.0328247277066112,
+    "translation_cost": 0.015723
+  },
+  {
+    "input_indig": "Hmuya ka karac diyax saya?",
+    "input_ch": "今天的天氣怎麼樣？",
+    "pseudo_input_ch": "今天天氣怎麼樣?",
+    "output_indig_sha256": "5079b9968f0896feea7da3bdc9bf007457e05997eb3a85d0f0d9b9f4cba12416",
+    "output_ch_sha256": "7e51fa60a424e06cc6e5b61d9658c9dcb872d4791632d4f1e2b4b6ed5cb5de56",
+    "translation_time": 0.0549750798381865,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Emptsa, mrbu.",
+    "input_ch": "老師，早安。",
+    "pseudo_input_ch": "老師，早上好。",
+    "output_indig_sha256": "96aa1e2d2fb89469d8fef720b73bf32c46b14b9f51d72a6a8163d77de52b7108",
+    "output_ch_sha256": "f8fba18f873555d1cffca0419ebd59292f0926bef23040638b60baeec8889c94",
+    "translation_time": 0.7680531209334731,
+    "translation_cost": 0.001295
+  },
+  {
+    "input_indig": "Malu, bsiyaq ta ini tqita da!",
+    "input_ch": "你好，很久沒見了！",
+    "pseudo_input_ch": "好久不見。",
+    "output_indig_sha256": "c57afea5806951bfc2dff10b4611275765175c5b6993c1f8235a05c81a3cef4b",
+    "output_ch_sha256": "1f9aab3e70083311e14ef91d27765df80db83a3b2e4c00088088fabd73faa803",
+    "translation_time": 1.4524106467142701,
+    "translation_cost": 0.026735
+  },
+  {
+    "input_indig": "Musa su inu ka kusun?",
+    "input_ch": "明天要去哪裡啊？",
+    "pseudo_input_ch": "你明天要去哪裡？",
+    "output_indig_sha256": "392902446e55caf2aa58bba00844effbb6006c4a13eebaa9a9d5e066eab48b5a",
+    "output_ch_sha256": "1d7cadd0f486ddebd71416416d7aa2f264789638099021ffe539e1f3282cbd76",
+    "translation_time": 0.904686763882637,
+    "translation_cost": 0.011575
+  },
+  {
+    "input_indig": "Saya tduwa ekan hu?",
+    "input_ch": "現在可以吃飯了嗎？",
+    "pseudo_input_ch": "現在可以吃東西嗎？",
+    "output_indig_sha256": "56015a0a6f30f698e7a86ddc61a04fe96bf3e65e89ad6435eaa33e12862e010d",
+    "output_ch_sha256": "6a2aae1783dd57a1e9431f1d326274a079483158a1c8a4fd98c9ce7aeb4834c5",
+    "translation_time": 0.6658128369599581,
+    "translation_cost": 0.00144
+  },
+  {
+    "input_indig": "Piya ka mnswayi sapah isu?",
+    "input_ch": "你家有幾個兄弟姊妹啊？",
+    "pseudo_input_ch": "你家有多少兄弟姊妹？",
+    "output_indig_sha256": "28da049f33ddfd48e41a055e3bec92ad8c929d804d7741166f90c78c5a597b6d",
+    "output_ch_sha256": "61aaf3fe3bf4747b54dbe17452a3cc7384f3c79e159b95285b177e66af8f1afb",
+    "translation_time": 0.9270781436935067,
+    "translation_cost": 0.001568
+  },
+  {
+    "input_indig": "Nan yobi ka saya?",
+    "input_ch": "今天週幾？",
+    "pseudo_input_ch": "今天星期幾?",
+    "output_indig_sha256": "ff099d11d4c32842f6ebb58e37fcff7e0b8d041e64fb64f26a6144ca2bedc6dd",
+    "output_ch_sha256": "7e06f3148f70f58ccd20307648803914de3ded7fb133b8f3616fe6191f0a1815",
+    "translation_time": 0.049424804747104645,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Mkla isu ka yaku ima hu?",
+    "input_ch": "你知道我是誰嗎？",
+    "pseudo_input_ch": "你知道我是誰嗎？",
+    "output_indig_sha256": "bce34c16738c14f01ffa7f1b11ca1b629c5e90369a704349864349c60d0ff41b",
+    "output_ch_sha256": "16228916ba6f5cadcd2b3c1cf4ea4648ed6627bb8e2312ae01f2c18290aeab03",
+    "translation_time": 0.870302717667073,
+    "translation_cost": 0.001468
+  },
+  {
+    "input_indig": "Piya sediq ka sapah su?",
+    "input_ch": "你家有幾個人？",
+    "pseudo_input_ch": "你家有多少人？",
+    "output_indig_sha256": "d19c92aa3662b6bd91cfdace50edb79c277462e2b24fdc94f78f5048a4397a2d",
+    "output_ch_sha256": "613428eb096c0cd18fd2bc7a69dfa2a5378f69e34c5e69639685ef37902d052b",
+    "translation_time": 1.0005773417651653,
+    "translation_cost": 0.006715
+  },
+  {
+    "input_indig": "Wa inu ka qmpah su?",
+    "input_ch": "你在什麼地方工作呢？",
+    "pseudo_input_ch": "你在工作嗎？",
+    "output_indig_sha256": "5f245858d8bec3e2f7cdc060b8f98e34b691f7d95371a15ccc738eb54e85c31d",
+    "output_ch_sha256": "aec874ac7d26fc2fa43d3964d82ea34111847207ad6abff3a7121a7867e53f85",
+    "translation_time": 1.057149562984705,
+    "translation_cost": 0.011788
+  },
+  {
+    "input_indig": "Hmuya ka karac diyax saya?",
+    "input_ch": "今天天氣怎麼樣？",
+    "pseudo_input_ch": "今天天氣怎麼樣?",
+    "output_indig_sha256": "77ba97cc32b0c8863f4bc6128159b88ab68d16c3160811943eebe02190485d55",
+    "output_ch_sha256": "fcec248169eff7f944764022dccd17958dcd2ffff6f5e18439a27940df96964d",
+    "translation_time": 0.04679707624018192,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Pniyah su inu ka isu?",
+    "input_ch": "你是從哪裡來的？",
+    "pseudo_input_ch": "你從哪裡來？",
+    "output_indig_sha256": "6243b226cea88e89e651b17bbcb8faa1e5858886d4d14d24cb461aef421ba847",
+    "output_ch_sha256": "59f542ffc0f0a15774a1d125b7b295cfda9f18654f3750db7d9e61a08dabdfaf",
+    "translation_time": 0.0480440529063344,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Piya tuki ka saya?",
+    "input_ch": "現在幾點了？",
+    "pseudo_input_ch": "現在是幾點鐘？",
+    "output_indig_sha256": "502b7a8287c7596152bad5860486c22d1e4e8a4f300df1f13666c910fa8a0467",
+    "output_ch_sha256": "a8a8525d4c31dcc0b45e2709187cc773608e275d96ff486a214f137b3a1c2932",
+    "translation_time": 0.06235196441411972,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Wa mniq inu ka alang namu?",
+    "input_ch": "你們的部落在哪裡？",
+    "pseudo_input_ch": "你們的部落在哪裡?",
+    "output_indig_sha256": "6982523143694044176429f8346b44de4d1de5d671f799f23be3d787804ed361",
+    "output_ch_sha256": "24ddf1620faad95f949cba1f705e9b299baa1c436066361675a85bb1dd24620d",
+    "translation_time": 0.05248260870575905,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Tim Cook ka hangan niya haw.",
+    "input_ch": "他叫做Tim Cook嗎？",
+    "pseudo_input_ch": "他的名字是Tim Cook嗎？",
+    "output_indig_sha256": "b31fdd5cb1ef0cff1d996c32f6a886e7351fa5c558e6c6ed40da0ad4ee9a7937",
+    "output_ch_sha256": "091470736a273846d2abbc2dbe5d1aa2eac1f9df4deab62a88086f117a66aa44",
+    "translation_time": 1.4084775620140135,
+    "translation_cost": 0.021543
+  },
+  {
+    "input_indig": "Wada nganguc ka isu o, wa madas manu hu?",
+    "input_ch": "你出門的時候帶了什麼嗎？",
+    "pseudo_input_ch": "你出去的時候，帶著什麼嗎？",
+    "output_indig_sha256": "b1c84a264ca3e70433466b52f1f6fe17e25ed231ab2b1943156b8f5feb7c8713",
+    "output_ch_sha256": "5c0d9c67554baf2b395cce56cf4c87dc7e5b1acde3eb40171bdf6f6824711c9b",
+    "translation_time": 1.9204688873142004,
+    "translation_cost": 0.029078
+  },
+  {
+    "input_indig": "Manu ka qmpah isu?",
+    "input_ch": "請問你是做什麼工作的呢？",
+    "pseudo_input_ch": "你的工作是什麼？",
+    "output_indig_sha256": "a5db527397daa6e19c97f331c4c326cf92fdde0fd675e720482216adff1f8d10",
+    "output_ch_sha256": "b6bf71d9ebfbde187588d46574c64079dca1d71ea08c2dfc8771def349270047",
+    "translation_time": 0.6366468076594174,
+    "translation_cost": 0.001393
+  },
+  {
+    "input_indig": "Hmuya ka karac diyax saya?",
+    "input_ch": "今天天氣怎麼樣？",
+    "pseudo_input_ch": "今天天氣怎麼樣?",
+    "output_indig_sha256": "ab1027622d60b919e1e4022f2c0e73c77ce5d16c026a485f62fe8d0587400c07",
+    "output_ch_sha256": "25b3d97539429df6f7c93102af8a964f9ec1e62ce9bba6430e64919d96a2cfbd",
+    "translation_time": 0.04577075969427824,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Wa su hmuya saya?",
+    "input_ch": "你現在在做什麼？",
+    "pseudo_input_ch": "你現在在做什麼？",
+    "output_indig_sha256": "c662dc281151b1755a79e6510de32dfb388f6ad21181d213c1059ceab999a2fa",
+    "output_ch_sha256": "db750934fea7c0257b05e8e23629c7a9d18c28a50ddf800a38ffbf6ccf24a0ee",
+    "translation_time": 0.7744793468154967,
+    "translation_cost": 0.01126
+  },
+  {
+    "input_indig": "Ayuc, wa su sapah hu?",
+    "input_ch": "Ayuc，你在家嗎？",
+    "pseudo_input_ch": "Ayuc，你在家嗎?",
+    "output_indig_sha256": "3e730dbdb2c32d253b5fa9a33e9ea5675227a07f174c73612d14b6b1403959a4",
+    "output_ch_sha256": "1f1fb2aa0f3dd366ffc0536ee1f83143b9fb08401d9545856fcd7d501e9c9fbd",
+    "translation_time": 0.04967999178916216,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Niqan piya papak na ka krarang hu?",
+    "input_ch": "螃蟹有幾隻腳？",
+    "pseudo_input_ch": "下午有多少人？",
+    "output_indig_sha256": "abac7a48ac0ee17162ad3b3766e218cc0685e83c91d06500b6ec99eeba1f9719",
+    "output_ch_sha256": "388caa64dd1ce07f0523863fcbbe02c70cdd8e21ae1f4dc98647b327b57a6559",
+    "translation_time": 1.050329100806266,
+    "translation_cost": 0.023593
+  },
+  {
+    "input_indig": "Hmuya ka karac diyax saya?",
+    "input_ch": "今天的天氣怎麼樣？",
+    "pseudo_input_ch": "今天天氣怎麼樣?",
+    "output_indig_sha256": "0968da8ccad9dc64dd1f14e6a728dcff9a8e8092f82b5cec44d7839ff65a342a",
+    "output_ch_sha256": "46246f890230edb854612100809f8443be5e56c04ecb8bd005a5a3d39197c5b4",
+    "translation_time": 0.0449371300637722,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Manu qpahun ka bubu su saya?",
+    "input_ch": "你媽媽現在在做什麼？",
+    "pseudo_input_ch": "你媽媽現在在做什麼？",
+    "output_indig_sha256": "5666b5e44b77d166511f83df1ca91753a34c5a784012d5a236e833a0e8f60185",
+    "output_ch_sha256": "e5b33917818b1e3c1fa6215b142a30e2c7ee13a077225d3ed8a1b57e309e1453",
+    "translation_time": 1.0372929740697145,
+    "translation_cost": 0.021855
+  },
+  {
+    "input_indig": "Malu isu ka saya hu?",
+    "input_ch": "你最近怎麼樣？",
+    "pseudo_input_ch": "你現在好嗎？",
+    "output_indig_sha256": "ce9516959c97e3b4cecc664739c2eaef2d05cf86d80afcf1710921f293a21036",
+    "output_ch_sha256": "5ea0b7679c478dc418db12cecff91374770e431864b8b5ce640f4998fb3c8695",
+    "translation_time": 0.9459349159151316,
+    "translation_cost": 0.00145
+  },
+  {
+    "input_indig": "Bsiyaq yami balay ini awah da, iya kingal su mkan idaw?",
+    "input_ch": "我們好久沒聚了，要不要一起吃飯？",
+    "pseudo_input_ch": "好久沒來，我們不吃飯嗎？",
+    "output_indig_sha256": "2c26160f83092f9ab46ae2f68813c90e9f38b356eef320fbe95aa42a71ac31aa",
+    "output_ch_sha256": "685884d38006d88b81adad9666828014ccfd5a217e3e7401103efff2c9764095",
+    "translation_time": 1.6887277881614864,
+    "translation_cost": 0.04553
+  },
+  {
+    "input_indig": "Hmnuya musa sapah pyasan ka isu?",
+    "input_ch": "你平常怎麼去學校的？",
+    "pseudo_input_ch": "你平常怎麼去學校？",
+    "output_indig_sha256": "7d521a8a9fb482d131790a7d2522b0a4a69403a3585c984074c349aead209912",
+    "output_ch_sha256": "6f9951e3fc06ba0a7d62054be7fc83f4f4052ab436dfc1a119ad62d1f9eef059",
+    "translation_time": 1.1377345458604395,
+    "translation_cost": 0.007038
+  },
+  {
+    "input_indig": "Malu ka ekan sapah namu hu?",
+    "input_ch": "你們家的食物怎麼樣？",
+    "pseudo_input_ch": "你們家吃東西好嗎？",
+    "output_indig_sha256": "8e15c5eb830e790806f886fef0cf82c91dfe6a58265a7540b99231cc11f2097e",
+    "output_ch_sha256": "650661d5a18955f7dfd32e0c6b4c88ddd2bff733838cd9277f155f30761a1951",
+    "translation_time": 0.871905327308923,
+    "translation_cost": 0.001488
+  },
+  {
+    "input_indig": "Mnchuya su musa Takaw ka isu?",
+    "input_ch": "你怎麼去高雄的？",
+    "pseudo_input_ch": "你怎麼去高雄？",
+    "output_indig_sha256": "f4973cc258d1e7ebeec9fd0ec5d5d5604c98f542d76b7e5ccf34ee4a709c6557",
+    "output_ch_sha256": "b48f7e18528ed6fa451f3ebca63ef8dfaa01d9f68ec6eee647db4bdc09aca1fd",
+    "translation_time": 1.1710645048879087,
+    "translation_cost": 0.021988
+  },
+  {
+    "input_indig": "Ima su ka isu hu ?",
+    "input_ch": "請問你是誰？",
+    "pseudo_input_ch": "請問你是誰？",
+    "output_indig_sha256": "197528d0ae9b9978aac6101475bf8c6324cc986d9200ed9f037355b60b3ab58e",
+    "output_ch_sha256": "16b2edc260d314da7c40c39fa657d0d3b107c26dd2a8a79f143d1560d334c2dd",
+    "translation_time": 0.05042475275695324,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Hmuya ka karac kman saya?",
+    "input_ch": "今晚的天氣怎麼樣？",
+    "pseudo_input_ch": "今天晚上天氣如何?",
+    "output_indig_sha256": "eeffdfab8a7615530aee1bdedac0b0a34b27c1990b53235823d85ea0ceff6fa2",
+    "output_ch_sha256": "6df644a1f9cf9bfb8a96dbb4facf547591459d670e71ecbab20d9962f88a081f",
+    "translation_time": 0.04578669695183635,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Hmuya ka karac diyax saya?",
+    "input_ch": "今天天氣怎麼樣？",
+    "pseudo_input_ch": "今天天氣怎麼樣?",
+    "output_indig_sha256": "31105f6b4fd4464ce6b2d815a4242dd77afdb053242c56a57a2bb93b5f2a30f6",
+    "output_ch_sha256": "6b8610aba0df3d609f930ded7cb6ff19e60c0692ee0b515929f1458c74d5604b",
+    "translation_time": 0.05277469102293253,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Bubu, jiyax saya mrbu ekan manu mrbu?",
+    "input_ch": "媽，今天早上吃什麼早餐？",
+    "pseudo_input_ch": "媽媽，今天早上吃什麼早餐？",
+    "output_indig_sha256": "1ddd19bf92185c99491fc5d53379a88882fa730c16ce394065e0cb3447da8a59",
+    "output_ch_sha256": "b655d5a668e80d8e8b5839e129fb16c853e951e5bbe9d60eaf411945155e3869",
+    "translation_time": 0.8023001779802144,
+    "translation_cost": 0.001545
+  },
+  {
+    "input_indig": "Diyax saya ka naku diyax pntingan!",
+    "input_ch": "今天是我的生日！",
+    "pseudo_input_ch": "今天是我的生日！",
+    "output_indig_sha256": "32c3b59c884993122e33f28c2259620cae2c5aa117ea580f9aa826635c965ef1",
+    "output_ch_sha256": "ae1dff903caf4e1f12d981b4ef7f03c1e5e1d5b2d58a4f193421ba264a1cb6c4",
+    "translation_time": 0.9699545362964272,
+    "translation_cost": 0.001515
+  },
+  {
+    "input_indig": "Bubu, nii ku da sapah rhngun.",
+    "input_ch": "媽媽，我已經到家門口了",
+    "pseudo_input_ch": "媽媽，我來了家裡。",
+    "output_indig_sha256": "fd690a865e9b288fe5b7c5de4bcfc4c9429b272dfd0e298332dacf30faca2899",
+    "output_ch_sha256": "e237277712abd489474d2960250eaa974f75e138d835ff266004d1b60f067901",
+    "translation_time": 1.4650087072513998,
+    "translation_cost": 0.021853
+  },
+  {
+    "input_indig": "Piya knkawas ngiyaw nisu?",
+    "input_ch": "你的貓幾歲了？",
+    "pseudo_input_ch": "你的貓幾歲？",
+    "output_indig_sha256": "ef92cf842f86c304328624c7c67edaa96e466b764e5f025553a23c54690a12df",
+    "output_ch_sha256": "41597e00a3d4651f2123cc56d2c6da4abe05fe4eb9cc568f7b22edefcfd9f7e1",
+    "translation_time": 0.8528849198482931,
+    "translation_cost": 0.012263
+  },
+  {
+    "input_indig": "Manu ka ekan yami kman malu?",
+    "input_ch": "那我們今晚吃什麼好呢？",
+    "pseudo_input_ch": "我們晚上吃什麼好?",
+    "output_indig_sha256": "7c1dd4fcf15bbb6befbbd50c5bae48a489fc722bb75310d127c488d2d908d9cb",
+    "output_ch_sha256": "27458d0bd7b466bd6668bcc99dd8b5848beea8d9f6f31c1ec4aeda9cf10175f5",
+    "translation_time": 0.8024087850935757,
+    "translation_cost": 0.001483
+  },
+  {
+    "input_indig": "Piya hiyi tnswayi su snaw mi qridin?",
+    "input_ch": "你有幾個兄弟姐妹？",
+    "pseudo_input_ch": "你有幾個兄弟姐妹?",
+    "output_indig_sha256": "01006fdef19da51cdc1c624d09badc03092d9ad0fabdccdb348551ee7e1e79e0",
+    "output_ch_sha256": "d1161eefdfc14ddf616f224d23571c6c82427b7688565bcfc0140b5d6fdd1434",
+    "translation_time": 0.050338503904640675,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Wey ! Tduwa su rmngaw ka yaku nisu hangan hu ?",
+    "input_ch": "嗨！你可以告訴我你的名字嗎？",
+    "pseudo_input_ch": "哇！你的名字是什麼呢？",
+    "output_indig_sha256": "c4d6e9404cf97cea14ebddc1230459d8338b84463ae3038e39be3de529ab6dbd",
+    "output_ch_sha256": "60aa4521c1d34d0f4e27f663bd241c7bc689f332f2869af2b42e6ce6a20482e3",
+    "translation_time": 1.1400853339582682,
+    "translation_cost": 0.018655
+  },
+  {
+    "input_indig": "Bsiyaq ta ini tqita da, malu su ini?",
+    "input_ch": "好久不見了，你最近怎麼樣？",
+    "pseudo_input_ch": "你好久不見，你好嗎？",
+    "output_indig_sha256": "7c1a685c701482ef31fd85d0f3816715404f6fddc5de191d42b7cbf0835b28f3",
+    "output_ch_sha256": "ee6acdbc7cb8d4c324faa4be4e98cf9d64926779818d5fe7856bf7a41c316335",
+    "translation_time": 1.6115641379728913,
+    "translation_cost": 0.036505
+  },
+  {
+    "input_indig": "Hmuya ka karac diyax saya?",
+    "input_ch": "今天天氣怎麼樣？",
+    "pseudo_input_ch": "今天天氣怎麼樣?",
+    "output_indig_sha256": "715c4a3ad2c7b006b5086e05ea49ddb2006eb7f012e9554e8e8d2cbfc9d89a34",
+    "output_ch_sha256": "48a95592bf89bc62401a3bff5eb9ca90d478db40a881d3bf33f1c61dca32f126",
+    "translation_time": 0.04933254886418581,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Manu ka hmuya?",
+    "input_ch": "發生了什麼事？",
+    "pseudo_input_ch": "你為什麼這樣？",
+    "output_indig_sha256": "a77e7ff624431bbca59962496c9a6e58592bdd84f182cae3ac889d94b4e1c86f",
+    "output_ch_sha256": "8bbbe7df58d4aa4bc30cc647c0733022029e33cad0fc21aa61384232f889c334",
+    "translation_time": 0.8879295391961932,
+    "translation_cost": 0.00142
+  },
+  {
+    "input_indig": "Ingpic ima ka ni?",
+    "input_ch": "那支筆是誰的？",
+    "pseudo_input_ch": "這是誰的筆？",
+    "output_indig_sha256": "1adf8cb2cda7208153ded876d51b42a9247224dafa9c9bc9608c444e59290ef6",
+    "output_ch_sha256": "14b199202a2fe2a892006a70e34c9d22886fdff36aa0419265efa406147e5ce4",
+    "translation_time": 0.6532066860236228,
+    "translation_cost": 0.00131
+  },
+  {
+    "input_indig": "Hmuya su hini ka isu?",
+    "input_ch": "你怎麼到這裡的？",
+    "pseudo_input_ch": "你怎麼來這裡的？",
+    "output_indig_sha256": "d5baf21331fa97353f9ee3f0688a0d1c71c4af54318c83f9da9466540514ca39",
+    "output_ch_sha256": "b7a1fde479c0c11d60537d130adfb0b579d9a0197faaae7ea004a509458ebaa5",
+    "translation_time": 1.1771205239929259,
+    "translation_cost": 0.011865
+  },
+  {
+    "input_indig": "Diyax saya hu msangay?",
+    "input_ch": "今天是不是放假？",
+    "pseudo_input_ch": "今天休息嗎？",
+    "output_indig_sha256": "8df32a767616031351a2c562fab7cad0c64e01dd7386a5a382bc107bf566df0c",
+    "output_ch_sha256": "db4fc175ddb633ed9e0a2f4d49479bf3564c67a05d53aa273ae9b598e23e0bbb",
+    "translation_time": 0.7269950099289417,
+    "translation_cost": 0.001368
+  },
+  {
+    "input_indig": "Khnu diyax ka tapa basu musa Taycyu hu?",
+    "input_ch": "搭巴士去台中要多久？",
+    "pseudo_input_ch": "搭公車去臺中要多久？",
+    "output_indig_sha256": "b3ced6b2fa12b6df25d389040061f611d4029b8e27c4324845942114acbab731",
+    "output_ch_sha256": "c61319979589a3ed886b5e24e7c0788c81f51242088fd429cba4acb7c81b0148",
+    "translation_time": 1.2570212371647358,
+    "translation_cost": 0.028405
+  },
+  {
+    "input_indig": "Niqan sanan tapa basu ka hini hu?",
+    "input_ch": "請問這附近有公車站嗎？",
+    "pseudo_input_ch": "這附近有公車站嗎?",
+    "output_indig_sha256": "70e5faf91b80fd6400462dc449cd41223b13be2641d803211216d1acb6de0a23",
+    "output_ch_sha256": "e33b7d1374ac5a15635a0ef760ffa0220247f432dea9b8d0940a1580ac4a9994",
+    "translation_time": 0.04998752009123564,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Saman niqan ka diyax su kusun hu? Tduwa su iyah sapah yaku ppulah hu?",
+    "input_ch": "明天你有空嗎？可以來我家玩嗎？",
+    "pseudo_input_ch": "明天你有空嗎？可以來我家玩嗎？",
+    "output_indig_sha256": "029c5a1b09d8d247b9245ee383d28d216931a74c853338dfcebe99d2987ca544",
+    "output_ch_sha256": "2873a0c9b608d5ee888ee176348d21cfbc2ed6f8b42a18cc4562b5dd7c16fbc1",
+    "translation_time": 1.6895546992309391,
+    "translation_cost": 0.027873
+  },
+  {
+    "input_indig": "Hmuya ka karac diyax saya?",
+    "input_ch": "今日天氣怎麼樣？",
+    "pseudo_input_ch": "今天天氣怎麼樣?",
+    "output_indig_sha256": "77ba97cc32b0c8863f4bc6128159b88ab68d16c3160811943eebe02190485d55",
+    "output_ch_sha256": "fcec248169eff7f944764022dccd17958dcd2ffff6f5e18439a27940df96964d",
+    "translation_time": 0.050180274061858654,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Hmuya ka karac diyax saya?",
+    "input_ch": "今天的天氣怎麼樣？",
+    "pseudo_input_ch": "今天天氣怎麼樣?",
+    "output_indig_sha256": "3bae847920530a3d5b1aa7bd9d3d8950bf393d307ff09e28e25bfc867137c691",
+    "output_ch_sha256": "9ec6cd734f4b4bae1bde060f0812fe14b9fe1625603e015f04d33b576fb06b9f",
+    "translation_time": 0.04833778599277139,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Ima su ka isu hu ?",
+    "input_ch": "請問你是誰？",
+    "pseudo_input_ch": "請問你是誰？",
+    "output_indig_sha256": "4f941a68aa7769230c96253839f723259796cf1b1390baac6755ec9654c93c19",
+    "output_ch_sha256": "1c750d5cf725d6d2222ef0d7246e9d58e983a052457688dcd40de6991032f779",
+    "translation_time": 0.04612020682543516,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Manu ka Taywan diyax smsman jingcya?",
+    "input_ch": "什麼是台灣神社祭典日？",
+    "pseudo_input_ch": "台灣神社祭典日是什麼？",
+    "output_indig_sha256": "a80638df7a6fd1140cf3a32772c97cdd876b2126a6414dd7dbfc0656b4cbe344",
+    "output_ch_sha256": "11c20f332e1ad508432fd561cf7d0ab18fd538a9b42020efc8fd1148e70cdb07",
+    "translation_time": 1.2971500442363322,
+    "translation_cost": 0.022918
+  },
+  {
+    "input_indig": "Sow qtaan ka teynaw enduwa kbeyhing, hu chdin?",
+    "input_ch": "這台電腦看起來很大，是不是很重？",
+    "pseudo_input_ch": "看起來這台電腦真的很大，很重嗎？",
+    "output_indig_sha256": "7c2bd35f0f696760f165261a17535c08824aeef1d9e006cfd10f23eefc3aa96b",
+    "output_ch_sha256": "7e9256f3cb75d76dcc691f59b0c7791515da7095b91efeda1f8a2bbb8f3789bd",
+    "translation_time": 0.9717092830687761,
+    "translation_cost": 0.001753
+  }
+]

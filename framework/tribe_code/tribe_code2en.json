@@ -1,0 +1,52 @@
+{
+    "MPW": "Central Paiwan",
+    "NPW": "Northern Paiwan",
+    "SPW": "Southern Paiwan",
+    "EPW": "Eastern Paiwan",
+
+    "TBN": "Tanshuey Bunun",
+    "ZBN": "Takibakha Bunun",
+    "KBN": "Kakabus Bunun",
+    "LBN": "Luan Bunun",
+    "JBN": "Isbukun Bunun",
+
+    "NSA": "Nanshi Amis",
+    "HCA": "Hengchun Amis",
+    "CAA": "Coastal Amis",
+    "XGA": "Sakizaya Amis",
+    "MLA": "Maluan Amis",
+
+    "TNR": "Donah Rukai",
+    "DWR": "Dawu Rukai",
+    "MLR": "Maolin Rukai",
+    "WSR": "Wanshan Rukai",
+    "WTR": "Wutai Rukai",
+    "EGR": "Eastern Rukai",
+
+    "NWP": "Nanwang Puyuma",
+    "JHP": "Jianhe Puyuma",
+    "WGP": "Western Puyuma",
+    "ZBP": "Zhiben Puyuma",
+
+    "SJT": "Siouci Atayal",
+    "YZT": "Yilan-Ze Atayal",
+    "ZAT": "Ze Atayal",
+    "WST": "Wenshui Atayal",
+    "WDT": "Wanda Atayal",
+    "SKT": "Sakolic Atayal",
+
+    "TDS": "Tkdaya Seediq",
+    "TLS": "Truku Seediq",
+    "DDS": "Toda Seediq",
+
+    "THH": "Thao",
+    "COU": "Tsou",
+    "YAM": "Yami",
+    "HLL": "Hla'alua",
+    "SKZ": "Sakizaya",
+    "KEB": "Kavalan",
+    "KNV": "Kanakanavu",
+    "TRK": "Truku",
+    "SAI": "Saisiyat",
+    "CAA_old": "Coastal Amis"
+}

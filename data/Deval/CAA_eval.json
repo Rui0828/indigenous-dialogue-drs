@@ -1,0 +1,902 @@
+[
+  {
+    "input_indig": "Naw ko maolah kiso a mionto?",
+    "input_ch": "為什麼你喜歡運動?",
+    "pseudo_input_ch": "為什麼你喜歡運動？",
+    "output_indig_sha256": "aee73560a0ea0cea525e3c94105ce7206b5e94ef6c8c47672ce2c7780cbd0ab1",
+    "output_ch_sha256": "5a8085a10f01ab5a8c363d3aa99466d455daf2c2687e27581803425d51046e18",
+    "translation_time": 8.020498991012573,
+    "translation_cost": 0.101283
+  },
+  {
+    "input_indig": "Kacihilomit pakaotofay saw?",
+    "input_ch": "騎摩托車要戴安全帽嗎？",
+    "pseudo_input_ch": "要戴安全帽嗎？",
+    "output_indig_sha256": "8381ed753cb3712edca8e3335443b592f51a5ecafb0752f0cbfe5b3be5a2f26b",
+    "output_ch_sha256": "7417897f00682e1a7708421b380c0c302d6158d64d3fcc9f0959d8c1c390d523",
+    "translation_time": 4.516873121261597,
+    "translation_cost": 0.042009
+  },
+  {
+    "input_indig": "O maan ko maohot a lalicayen no miso?",
+    "input_ch": "你想問什麼?",
+    "pseudo_input_ch": "你想問什麼?",
+    "output_indig_sha256": "99e2e10d2ae4f66c3efc2e4ee061c3d6fd7b62474e7ce264775801662957a0b6",
+    "output_ch_sha256": "0f5df9ef4fd30aff819391b2d78ed30b5ddbe398490d525cf4122e71be1e87af",
+    "translation_time": 9.279500246047974,
+    "translation_cost": 0.142977
+  },
+  {
+    "input_indig": "Masiday ko miming a waco.",
+    "input_ch": "遺失了一隻小狗。",
+    "pseudo_input_ch": "遺失了小狗。",
+    "output_indig_sha256": "98cb9da514ac598d025f90d5b1f68b6454c89fef54251c91a8bf3df7c52e4930",
+    "output_ch_sha256": "aa58de4bd570cdd6b38837a9f3e3999dee2fc336194b48e9869bb82a9048050c",
+    "translation_time": 6.491243124008179,
+    "translation_cost": 0.084645
+  },
+  {
+    "input_indig": "Mafana’ay kiso to o pana’ ko sapifoting haw?",
+    "input_ch": "你會用弓箭打獵嗎？",
+    "pseudo_input_ch": "你會用弓箭打獵嗎？",
+    "output_indig_sha256": "a99b8b0d6dbb3587153a6c95ed9544278c99004f4c604ce9130d5f3200f4bcfd",
+    "output_ch_sha256": "2201b8157c3cac636d42b1b0580e7378f811a5837c523898785610afbce7049c",
+    "translation_time": 9.847495794296265,
+    "translation_cost": 0.15192
+  },
+  {
+    "input_indig": "o tatalacowa kita anini?",
+    "input_ch": "我們今天要去哪裡。",
+    "pseudo_input_ch": "我們今天要去哪裡?",
+    "output_indig_sha256": "394e8f3ed1ea1c67e208d83d361d75f636d7bd3b0fcfeb937cef68beb1523725",
+    "output_ch_sha256": "eb1fabb0f2b84ebabe5b047ce67226c9a0716a44c68ceab94213ffae6b654ed8",
+    "translation_time": 0.0019698143005371094,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Talacowa kiso?",
+    "input_ch": "你去哪裡？",
+    "pseudo_input_ch": "你去哪裡？",
+    "output_indig_sha256": "394e8f3ed1ea1c67e208d83d361d75f636d7bd3b0fcfeb937cef68beb1523725",
+    "output_ch_sha256": "eb1fabb0f2b84ebabe5b047ce67226c9a0716a44c68ceab94213ffae6b654ed8",
+    "translation_time": 0.0016701221466064453,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Mimaan ci ina i 'alo?",
+    "input_ch": "媽媽在河邊做什麼？",
+    "pseudo_input_ch": "媽媽在河邊做什麼？",
+    "output_indig_sha256": "e7de7f6e4b5d0ecdf5ee6b2e61c3b2be3395d3da38576f252122501bb67bf51f",
+    "output_ch_sha256": "f30d5689e5e59118815cd2259d7b00aa88d517cf7becb6207137bc18ad21f50b",
+    "translation_time": 4.7100303173065186,
+    "translation_cost": 0.051954
+  },
+  {
+    "input_indig": "sefi",
+    "input_ch": "集會所。",
+    "pseudo_input_ch": "集會所。",
+    "output_indig_sha256": "06b78c99ef18c40237ab9adf98a22f2f8872d9c88401e650715ec8d9e6d23ee4",
+    "output_ch_sha256": "c475652c0f7f2133a921f2d26901fbd5acd0dc77ec8184075e99bc817a4e1876",
+    "translation_time": 4.36965274810791,
+    "translation_cost": 0.003222
+  },
+  {
+    "input_indig": "O maan ko cengel no riko no yofing?",
+    "input_ch": "郵差的衣服是什麼顏色？",
+    "pseudo_input_ch": "郵差的衣服是什麼顏色？",
+    "output_indig_sha256": "839f889237a5aa7e2a8ab3d8b312ffa8bf99c5e3ad5161d4bcf0c9f504cbb9d0",
+    "output_ch_sha256": "80e50ade66d3ab53d4f4d01c0885c63a2edb4e45d91befb980a79b95c662a5c2",
+    "translation_time": 8.835881471633911,
+    "translation_cost": 0.150246
+  },
+  {
+    "input_indig": "Ilisin no niyaro’ niyam itira i sakapito^ a folad no mihecahecaan.",
+    "input_ch": "每年的七月間，我們的部落舉行豐年祭。",
+    "pseudo_input_ch": "每年的七月間，我們的部落舉行豐年祭。",
+    "output_indig_sha256": "d78da732dabf97a114386bf66127458e042f386f45dc75709abedc5dff0c74a3",
+    "output_ch_sha256": "37035933519f9c6655c4d5b5535693b9c9fcccd5a64a5bc15de6d76989b9c5ba",
+    "translation_time": 11.02777099609375,
+    "translation_cost": 0.183834
+  },
+  {
+    "input_indig": "O maan koni",
+    "input_ch": "這是什麼？",
+    "pseudo_input_ch": "這是什麼？",
+    "output_indig_sha256": "fc53e8a22742dd0af50e1058cb5d43056c11fa62613f6e2d2261d1cc207bccb9",
+    "output_ch_sha256": "ea5454f744fff0678a7737d40e64db259851db5be2c819fee0e224a642f8728a",
+    "translation_time": 6.537731885910034,
+    "translation_cost": 0.005193
+  },
+  {
+    "input_indig": "O maan a aadopen ko mafana masadak to dadaya?",
+    "input_ch": "晚上能出來的是什麼動物？",
+    "pseudo_input_ch": "在晚上能出來的是什麼動物？",
+    "output_indig_sha256": "6381f477831c4ea87e6c62c513d22e863f95f1be89592e784254f2ab3580b9a0",
+    "output_ch_sha256": "5cdb5085aa5cc5bb07f1611ca69a958769c5d222b2e5936fb0562fb8a61b0957",
+    "translation_time": 8.939051389694214,
+    "translation_cost": 0.121839
+  },
+  {
+    "input_indig": "Kiwkay",
+    "input_ch": "教會",
+    "pseudo_input_ch": "教會",
+    "output_indig_sha256": "403d897fede61982799eacef23ccb902a5261185f7a2b602a6fa11184322441a",
+    "output_ch_sha256": "71bae61a5805eadd9ef988b4a4059486e78f1f595a7275452168c0f21d429931",
+    "translation_time": 4.472384452819824,
+    "translation_cost": 0.004113
+  },
+  {
+    "input_indig": "O maan ko mangaay a kaenen to ra I tongrohay no parar?",
+    "input_ch": "桌上的食物我可以吃嗎？",
+    "pseudo_input_ch": "桌上的食物我可以吃嗎？",
+    "output_indig_sha256": "2c02302c190cb02978ac157b9efb28059dbbbd88e43e682440d98de8a270a687",
+    "output_ch_sha256": "764e7c807128df22817153b5976c059c21b0411f4a51e0f079fdf5206d0ec911",
+    "translation_time": 14.968077421188354,
+    "translation_cost": 0.250242
+  },
+  {
+    "input_indig": "Pina ko rinom no toki?",
+    "input_ch": "幾點鐘。",
+    "pseudo_input_ch": "時鐘有幾支針？",
+    "output_indig_sha256": "7183c31b971dc8be17dd6d8f6c1b4989fd5ff7c7e96c47ab81ecd3e5c68f248a",
+    "output_ch_sha256": "68dcbb6b59d623494fa8d3af40acbfd2506384087e78b20d1912dcb0304d1187",
+    "translation_time": 7.828205823898315,
+    "translation_cost": 0.084963
+  },
+  {
+    "input_indig": "Halafinto a caka saso araw kita.",
+    "input_ch": "好久不見。",
+    "pseudo_input_ch": "好久不見。",
+    "output_indig_sha256": "96414040820ce3f472519a8810587be3d923404e79a53a148ebcc3753104b558",
+    "output_ch_sha256": "78ebf88fe0e3f4e32963aa625fd512b959d5ddad3eabf7d8326b82c41d2f09af",
+    "translation_time": 0.0019023418426513672,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Mafana kiso a romadiw to radiw no Pangcah haw?",
+    "input_ch": "你會唱阿美族的歌嗎？",
+    "pseudo_input_ch": "你會唱阿美族的歌嗎？",
+    "output_indig_sha256": "e3f2e8a4e2a07b11dfe96d3588ef55fd34bf7d1ceadef291151ddfe95f2568bb",
+    "output_ch_sha256": "c35f7d07a09a1863f90aca63d4a6a60a005f2403fc47e9b1105e2c3d32147bbf",
+    "translation_time": 9.189406156539917,
+    "translation_cost": 0.146523
+  },
+  {
+    "input_indig": "ra ko lotok no niyaro namo?",
+    "input_ch": "你們部落附近有山嗎？",
+    "pseudo_input_ch": "你們的部落附近有山嗎？",
+    "output_indig_sha256": "c2c9648c7e96e24efe016368596dba72ba59d1cae45ee0df7530e788ecaa6e5a",
+    "output_ch_sha256": "bd71a3a74063887299c0e5b690687431e8c868536717e5886254de2f2528b137",
+    "translation_time": 7.11518931388855,
+    "translation_cost": 0.099411
+  },
+  {
+    "input_indig": "Talacowa kiso inacila?",
+    "input_ch": "你昨天去哪裡。",
+    "pseudo_input_ch": "你昨天去哪裡？",
+    "output_indig_sha256": "903eda29585a44d26d67058485e21786893bb66a886cf29cbe1e5eb2c05043f9",
+    "output_ch_sha256": "3f2fdfd462485fec039a82fa65e806cf290eecf16b3ff8667f986a7698e96f08",
+    "translation_time": 0.0020406246185302734,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Lahoday a nanamen ko sowal no English?",
+    "input_ch": "英語好學嗎？",
+    "pseudo_input_ch": "英語好學嗎？",
+    "output_indig_sha256": "2217ede67e3292b0f0c94e840da6a2985f7ce3f984044b7a66c228a8f011be74",
+    "output_ch_sha256": "0861937ba5128973e2d7e695437912cd378ee35797029e8cc7c0a4981c0a36ee",
+    "translation_time": 9.056657552719116,
+    "translation_cost": 0.134106
+  },
+  {
+    "input_indig": "Kahofocan ni ama anini romiad.",
+    "input_ch": "今天是外婆的生日。",
+    "pseudo_input_ch": "今天是阿嬤的生日。",
+    "output_indig_sha256": "0d844ef8b47caf153920ee291f736f3264142b15ae47c0275dd7ccb636a9472f",
+    "output_ch_sha256": "4004d67147426348daa461d184ccf3e06e728668f0e8b4865d9a7bf6a744c42c",
+    "translation_time": 5.85959267616272,
+    "translation_cost": 0.054549
+  },
+  {
+    "input_indig": "Tahidangen no pitilidan ko kalas no niyaro’ mipacakat i tamiyanan .",
+    "input_ch": "學校邀請部落長老為我們舉辦成年禮。",
+    "pseudo_input_ch": "學校邀請部落長老為我們舉辦成年禮。",
+    "output_indig_sha256": "1c7e647b0bffa130d48b55a2117d0f37eaf445f3b681441049995085d0c28160",
+    "output_ch_sha256": "b88954d748021a6ff78c7afacc803ad8a2fefc0b9d8e3177115bb37bcf5e001a",
+    "translation_time": 11.134459018707275,
+    "translation_cost": 0.20622
+  },
+  {
+    "input_indig": "Nga’ay ho , singsi ?",
+    "input_ch": "你好嗎，老師？",
+    "pseudo_input_ch": "你好嗎，老師？",
+    "output_indig_sha256": "47009dc6b1f2d2cdea9e218255abe1596d4524f734f4fd17bcf05c0737d6d06f",
+    "output_ch_sha256": "9c334d8b304f881d68871578c47d3f231f624c0cb2b347cb368e8140564af658",
+    "translation_time": 4.275325059890747,
+    "translation_cost": 0.00465
+  },
+  {
+    "input_indig": "Mimaan ci mama a talalotok?",
+    "input_ch": "爸爸去山上做什麼。",
+    "pseudo_input_ch": "爸爸去山上做什麽？",
+    "output_indig_sha256": "4e9cbaee53df60f413c199056db008b1ef7518989279852a5f75ca579364a14d",
+    "output_ch_sha256": "beb0da7ec956b089c19989d321320a9e709ae8326e087b6882b4ec6321a5b302",
+    "translation_time": 0.0019352436065673828,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Maolah kako to posi no mako.",
+    "input_ch": "我喜歡我的貓。",
+    "pseudo_input_ch": "我喜歡我的貓。",
+    "output_indig_sha256": "3e82ae4804d84df7c14f2a53bba9a130970532201c9d310696416610f903ddb4",
+    "output_ch_sha256": "88369f0fa9db8c0dc955c9c36e7b4cc0a30952065318a7317d500f2db55ab622",
+    "translation_time": 4.946461200714111,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Maan ko tatokian no ilisinan?",
+    "input_ch": "豐年祭是什麼時候?",
+    "pseudo_input_ch": "豐年祭是什麼時候？",
+    "output_indig_sha256": "d2619ac693e4c3abf8d6af5b00b97e78a7f24c4a67e9847c18c2841b542e71a4",
+    "output_ch_sha256": "9f8a6c4832a66d7be2d1af467260da8b29366582c484a71c457f538a28f4eb79",
+    "translation_time": 6.641379117965698,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Matama ko masiday a waco saw?",
+    "input_ch": "找到遺失的狗了嗎？",
+    "pseudo_input_ch": "找到遺失的狗了嗎？",
+    "output_indig_sha256": "45468252d48896322951065a503d97c56ba7b3936e0c2a99420e127a24068fd0",
+    "output_ch_sha256": "529d2b5f018cee5f4428149600277308b0f708cb5fe139a92c8ebda3de87b23e",
+    "translation_time": 6.243681907653809,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Na misaosi to kiso tonian codad?",
+    "input_ch": "你讀過這本書嗎？",
+    "pseudo_input_ch": "你讀過這本書嗎？",
+    "output_indig_sha256": "cfae5371811e45c00feed8b0c76d9d3f1f7575b9d54bf6d9c2b60427a08f1c52",
+    "output_ch_sha256": "7fb0a6fef58c09f97af73ceb9e9fa81dbbdcf9f473c0bac482d1e0556ff8c5bf",
+    "translation_time": 6.6662514209747314,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "O maan ko kaolahan iso a komaen",
+    "input_ch": "你喜歡吃什麼",
+    "pseudo_input_ch": "你喜歡吃什麼",
+    "output_indig_sha256": "54a81b1689ec208a23ec452d7492db33b2b0a47c8270dad801774346cd34b88a",
+    "output_ch_sha256": "f43292e414d1a1e09f9339883c029de202cfc548008bc8da78f66d192a495855",
+    "translation_time": 0.0018422603607177734,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Pina ko toki mafoti kiso inacila to dadaya?",
+    "input_ch": "你昨天晚上幾點鐘睡覺？",
+    "pseudo_input_ch": "你昨天晚上幾點鐘睡覺？",
+    "output_indig_sha256": "893c8c39429e5e558b28620ade2b68ccad87c2ca203b8eaeeb6f4fa7e74ac360",
+    "output_ch_sha256": "016c08020e96f0b2a5677f8d3cc30b6261c6a828470ee3ac6ff840b5c0ca074c",
+    "translation_time": 5.392467498779297,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Harateng kamo miaca to o maan a wali etip?",
+    "input_ch": "你們想買什麼東西。",
+    "pseudo_input_ch": "你們想買什麼東西？",
+    "output_indig_sha256": "20f5993040593ab017bc2253e63b2fa1999036513c60831240bbbc7a1cacee75",
+    "output_ch_sha256": "181e0885ee457320ec62aea4e099cd70e96b2c1d6744e85d4e33a57e58a1bd10",
+    "translation_time": 6.313251972198486,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "I sakacowa ko masilsil no Pangcah?",
+    "input_ch": "阿美族分佈在哪裡？",
+    "pseudo_input_ch": "阿美族分佈在哪裡？",
+    "output_indig_sha256": "2b0043e1907f1d3b5970f5a5263721b7eebb1e1a090bd3f1ec360b2cc006d6f9",
+    "output_ch_sha256": "ee52e8b3c4e0cee9934401b094cbfe7b22584e9b73f5cc8c71f80b84d2d69f61",
+    "translation_time": 7.083971738815308,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "O niyaro’ niyam",
+    "input_ch": "我們的部落",
+    "pseudo_input_ch": "我們的部落",
+    "output_indig_sha256": "29ddebfcc8bae820416b76561db640c12da7c25f55dd427699fa7c74675da639",
+    "output_ch_sha256": "3b9012512200701f1d4a5f42bade3be7057a5ab4d5eb4b2755f41fa22d5548a6",
+    "translation_time": 3.7745044231414795,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Cima kiso?",
+    "input_ch": "你是誰。",
+    "pseudo_input_ch": "你是誰？",
+    "output_indig_sha256": "f61a7dfd8733e0f09ab1cdc81be224dfbb8514f58eaf550793dec0af6e08c8b0",
+    "output_ch_sha256": "2d376af0da4faf8d5d01090782ab553fa459ae63371fb59c9152c3f62a708742",
+    "translation_time": 0.0020127296447753906,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Sahonihoni kaen to heci no losay kiso?",
+    "input_ch": "你常常吃水果。",
+    "pseudo_input_ch": "你常常吃水果嗎？",
+    "output_indig_sha256": "4bd1f34484481c0409e6fbcf8890d0ceff0f5498fb04f4e2df2fc896c9509508",
+    "output_ch_sha256": "d4630796253b6b15a366f5f4b5a91bf27b6b1603e5da5a28faf72ac503948d3b",
+    "translation_time": 5.835902690887451,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Icowa ko fafahiyan a safa iso a mitilid?",
+    "input_ch": "你妹妹在哪裡上學？",
+    "pseudo_input_ch": "你的妹妹在哪裡上學？",
+    "output_indig_sha256": "9fb0acd1a1013898fccf810849951afb0864f6ddcf2e53f9e28d638d59cceea1",
+    "output_ch_sha256": "7f9a0ad1203558c76cc8c6ca7ee6dc6d673a36afcb99776eae09d9d90773b0a2",
+    "translation_time": 9.025459289550781,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Samaanay ko ngangan iso?",
+    "input_ch": "你的名字是什麼？",
+    "pseudo_input_ch": "你的名字是什麼？",
+    "output_indig_sha256": "e28fa9be2f3c357f294546a4b16253a10120c93bb9b66b992752b5ac9b1305db",
+    "output_ch_sha256": "33884d97400c3b9f23a1ec5f6529f3fb2a654e6fe964640a9106cc0b31e74ba9",
+    "translation_time": 5.769396066665649,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Icowa mateli iso ko impic?",
+    "input_ch": "鉛筆你放在哪裡？",
+    "pseudo_input_ch": "鉛筆你放在哪裡？",
+    "output_indig_sha256": "3bde57300001b5eaf8f3dfced260b498e4cfa855a873e371926bc250a152415e",
+    "output_ch_sha256": "77f1cca6b9448f45743080b17bbe9546bb5218aeb43000a0458b7d8150011b8e",
+    "translation_time": 0.0019443035125732422,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Macahiw kiso saw?",
+    "input_ch": "你肚子餓嗎？",
+    "pseudo_input_ch": "你肚子餓嗎？",
+    "output_indig_sha256": "99e2e10d2ae4f66c3efc2e4ee061c3d6fd7b62474e7ce264775801662957a0b6",
+    "output_ch_sha256": "0f5df9ef4fd30aff819391b2d78ed30b5ddbe398490d525cf4122e71be1e87af",
+    "translation_time": 4.16589617729187,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Nga’ay kako a micaliw to payso iso haw?",
+    "input_ch": "我可以跟你借錢嗎？",
+    "pseudo_input_ch": "我可以跟你借錢嗎？",
+    "output_indig_sha256": "f707c61375b9f56a589623473d8c2e81c807f89e5e9894a25309d5ffd4ed1e55",
+    "output_ch_sha256": "8791dbd4c8dd4fd42c2770a3d82c1a44a4b5f4d3bfaca86885b8e08d2562b06f",
+    "translation_time": 7.543569803237915,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Matawalay ako a miala ko payso ako, nga’ay micaliw Kako to payso i tisowanan haw?",
+    "input_ch": "我忘記帶錢了，我可以跟你借錢嗎？",
+    "pseudo_input_ch": "我忘記帶錢了，我可以跟你借錢嗎？",
+    "output_indig_sha256": "f707c61375b9f56a589623473d8c2e81c807f89e5e9894a25309d5ffd4ed1e55",
+    "output_ch_sha256": "8791dbd4c8dd4fd42c2770a3d82c1a44a4b5f4d3bfaca86885b8e08d2562b06f",
+    "translation_time": 13.499299764633179,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "O maan ko mimaan iso to romiamiad?",
+    "input_ch": "你每天做什麼？",
+    "pseudo_input_ch": "你每天做什麼？",
+    "output_indig_sha256": "32194a3310b17c2aff8b428dee08856618e2d16c4d052517281b313ed977d7d7",
+    "output_ch_sha256": "a4297bd9b21fe3abd300592393dc4d5615718cfc6865aeb2460d31e7064e81d0",
+    "translation_time": 8.288317441940308,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Papina ko salikaka iso?",
+    "input_ch": "你有幾個兄弟姊妹。",
+    "pseudo_input_ch": "你有幾個兄弟姊妹？",
+    "output_indig_sha256": "9fb0acd1a1013898fccf810849951afb0864f6ddcf2e53f9e28d638d59cceea1",
+    "output_ch_sha256": "7f9a0ad1203558c76cc8c6ca7ee6dc6d673a36afcb99776eae09d9d90773b0a2",
+    "translation_time": 0.009417057037353516,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Pina ko waco iso?",
+    "input_ch": "你有幾隻狗？",
+    "pseudo_input_ch": "你有幾隻狗？",
+    "output_indig_sha256": "49bdea201d37ee6d6bd18aa5385d18e3589fdbf945b5e8966bef2d573d78c7a4",
+    "output_ch_sha256": "98a5b45e4ee611c64f9840d74a5735fb42b6765cd64a36073ffe11952976d393",
+    "translation_time": 0.0041980743408203125,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Papina ko koliciw iso?",
+    "input_ch": "你有幾台腳踏車？",
+    "pseudo_input_ch": "你有幾輛腳踏車？",
+    "output_indig_sha256": "9fb0acd1a1013898fccf810849951afb0864f6ddcf2e53f9e28d638d59cceea1",
+    "output_ch_sha256": "7f9a0ad1203558c76cc8c6ca7ee6dc6d673a36afcb99776eae09d9d90773b0a2",
+    "translation_time": 6.032553672790527,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Mimaanay kiso?",
+    "input_ch": "你在做什麼。",
+    "pseudo_input_ch": "你在做什麼?",
+    "output_indig_sha256": "2d0fcc5603f20c80e4be2bdc2b2e53332ae61d01b9c0b3bd06524fd6245fac06",
+    "output_ch_sha256": "d1ad1964e171cc631a1a7052fcf745b86f64b43b543cc393d91d272f377acd69",
+    "translation_time": 0.0019104480743408203,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Pina ko mihecaan iso anini a mihecaan?",
+    "input_ch": "請問您今年幾歲了？",
+    "pseudo_input_ch": "請問您現在幾歲了？",
+    "output_indig_sha256": "da4652ed277985c6121ab4a415828011b9c65c3f12edf4ad385f9fac1baf827f",
+    "output_ch_sha256": "188a8c09d7c3ae59a118abd5dc283fe9d01445dc3753699b6b6648f3ef28a824",
+    "translation_time": 9.81225848197937,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "mi’aca kako to riko’.",
+    "input_ch": "我要買衣服",
+    "pseudo_input_ch": "我要買衣服。",
+    "output_indig_sha256": "bb357dd121a1c8d2f13b007260fe2f623ce53ed154afbb8fa69ccf5508be00c1",
+    "output_ch_sha256": "b1d944c97d7ed595829ffbba7d684670429509394c76ade625d001ff8aee63b2",
+    "translation_time": 5.618266344070435,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Tawki, harateng kako a mifalic to payso.",
+    "input_ch": "老闆，我想換錢。",
+    "pseudo_input_ch": "老闆，我想要換錢。",
+    "output_indig_sha256": "2be9e2c1bbb3391cc59330173d66bcd2bced41c78ecb02aaf242fb2102973e23",
+    "output_ch_sha256": "e10fd2ad1041a9d9f43a2c03224fb4656266eac1f170fa79302d8232f5d11812",
+    "translation_time": 6.176947593688965,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "masadak ko topi o mamacidal sanay .",
+    "input_ch": "野鴿子出來時就是天晴的徵兆。",
+    "pseudo_input_ch": "野鴿子飛翔必天晴。",
+    "output_indig_sha256": "56782f056663a29c2f81fb0493680e4220c07b8f0722d5bd2ba92644dd221773",
+    "output_ch_sha256": "8b08628ffbab4e20f3c33c6b7df817368cfce6c9a97027f032409c2b4ee0c408",
+    "translation_time": 7.96360182762146,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "miliso ko widang",
+    "input_ch": "去拜訪朋友。",
+    "pseudo_input_ch": "拜訪朋友",
+    "output_indig_sha256": "86da62e717a889b3e4535a39903d7093f27399d2e25cd9da81fd145cd81e4de0",
+    "output_ch_sha256": "87c6ae6644172fed3b760ca6e8df65eff44eb7b0ad0d2847b450fcebffbb3eaa",
+    "translation_time": 5.084792613983154,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Talaktak ko fongoh ako.",
+    "input_ch": "我的頭痛。",
+    "pseudo_input_ch": "我的頭痛。",
+    "output_indig_sha256": "cf2a6f450ee0222d28ea29e57af61df9b5e7a571ab51fb058f20405468924bca",
+    "output_ch_sha256": "0bfa30380a74512c6607b496176c031a9f65f4675119b2c75ab995c857ed63ab",
+    "translation_time": 5.380671501159668,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Adada ko mata ako.",
+    "input_ch": "我的眼睛痛",
+    "pseudo_input_ch": "我的眼睛痛",
+    "output_indig_sha256": "cf2a6f450ee0222d28ea29e57af61df9b5e7a571ab51fb058f20405468924bca",
+    "output_ch_sha256": "0bfa30380a74512c6607b496176c031a9f65f4675119b2c75ab995c857ed63ab",
+    "translation_time": 0.009277105331420898,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Cima kora tamdaw?",
+    "input_ch": "那個人是誰。",
+    "pseudo_input_ch": "那個人是誰？",
+    "output_indig_sha256": "a17775e6543b49cd176c4859a4bbb469537726b7d9b8fd56d58685d86036c3a4",
+    "output_ch_sha256": "66e6e5228242688508914de44371d682321437d82cf472c7dc37042e40058a51",
+    "translation_time": 0.003922224044799805,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "I cowa mikilim to sakafana’ ?",
+    "input_ch": "答案在哪裡可以找到？",
+    "pseudo_input_ch": "答案在哪裡可以找到？",
+    "output_indig_sha256": "968b0c9ecb0f3f0a31482c0f49e3a7234efbda537abaaf824b9f75462757cb5a",
+    "output_ch_sha256": "f62d8c2b0fa1bcf79c880f547b73cc32b2e510e9276119bd8cf344a3d02e9c9e",
+    "translation_time": 5.199051141738892,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Icowa ko rawang namo ?",
+    "input_ch": "你們的教室在哪裡？",
+    "pseudo_input_ch": "你們的教室在哪裡？",
+    "output_indig_sha256": "8b7672d93b3053ecd7ae7ec9b5a98475b471f5d7c19a6e1cb07f3d0a69ffe955",
+    "output_ch_sha256": "3e99e4d290792841f4d84d1eeaaa2b32e6608cd37a0b71e8831691036ca00d2b",
+    "translation_time": 4.7208356857299805,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "O hakowa ko pisonian to datok ato ^epip ?",
+    "input_ch": "什麼時侯可以吹口簧琴和竹笛？",
+    "pseudo_input_ch": "什麼時侯可以吹口簧琴和竹笛？",
+    "output_indig_sha256": "6471640c793b3803a1277dae94bac27e02b88ea26719f45ccb36996f7dcf6d23",
+    "output_ch_sha256": "0ee474bc1b8569d6574ec1fc20e10bd1451e11e43d1994365010b992102424bc",
+    "translation_time": 6.816389083862305,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "O maan ko datok ato ^epip ?",
+    "input_ch": "什麼是口簧琴和竹笛？",
+    "pseudo_input_ch": "什麼是口簧琴和竹笛？",
+    "output_indig_sha256": "2f06d83e1b04bd6c3eb7cd524c5a536ba51c5491a14b4b4fed94ff0554a0010c",
+    "output_ch_sha256": "1982791c7f6a069e024e1ebc9be893559da377331fe3b3d624022809fceb3aac",
+    "translation_time": 5.767765998840332,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Icowaay ko satakaraway a lotok no Taywan?",
+    "input_ch": "台灣最高的山在哪裡？",
+    "pseudo_input_ch": "台灣最高的山在哪裡？",
+    "output_indig_sha256": "8d2a618a4b796573bdf9940a7fd194b5614bf68ba03dd594e71e8e12ed999b55",
+    "output_ch_sha256": "d0dc9cc585f764621ffc6d83ea98bb89aa5703ed5fa7a4dd50002b56a54d43fd",
+    "translation_time": 8.079330921173096,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "cima ko ngaangan ningra?",
+    "input_ch": "他叫什麼名字？",
+    "pseudo_input_ch": "他叫什麼名字？",
+    "output_indig_sha256": "3e82ae4804d84df7c14f2a53bba9a130970532201c9d310696416610f903ddb4",
+    "output_ch_sha256": "88369f0fa9db8c0dc955c9c36e7b4cc0a30952065318a7317d500f2db55ab622",
+    "translation_time": 6.100873231887817,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "O maan ko cengel no kadit?",
+    "input_ch": "雲是什麼顏色？",
+    "pseudo_input_ch": "雲是什麼顏色？",
+    "output_indig_sha256": "6ba38132a058b3ff834a60d0c2f866498fdb325bdb4e56c288a6f13df42a2f29",
+    "output_ch_sha256": "ad2ae4e9ba5d65bc23ce03d8aa5d490738640e0520d47f22c727ffe21d92d317",
+    "translation_time": 7.304866313934326,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Osaw pina a romiad ko piilisin no niyaro namo?",
+    "input_ch": "你們部落的豐年祭有幾天？",
+    "pseudo_input_ch": "你們部落的豐年祭有幾天？",
+    "output_indig_sha256": "3518c8dbbd73765320d98fa24b7b20c5568ae935f53c5ccc01a362b65885e230",
+    "output_ch_sha256": "e1c59f58578bbb38cc049a7656393944e442d02ddc9a2f30c1cbd80129df9453",
+    "translation_time": 9.07898211479187,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Lima rimo^od ko impic , siwa rimo^od ko ciwming .",
+    "input_ch": "鉛筆一枝五元，筆記本一本九元。",
+    "pseudo_input_ch": "鉛筆一枝五元，筆記本一本九元。",
+    "output_indig_sha256": "710d7ca7a3b780cd2430dd7e59a5207309cb89e76556b8cdcd00982365b582c5",
+    "output_ch_sha256": "73d5c6d314aab4bb35f69198e0152941b34c87b1f6d42eb889ba8fe4d20da1cf",
+    "translation_time": 9.417206287384033,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Maolah kiso a mitengil to kimad haw?",
+    "input_ch": "你喜歡聽故事嗎？",
+    "pseudo_input_ch": "你喜歡聽故事嗎？",
+    "output_indig_sha256": "b0c8f72f3d36104c1e05f621f10e6e81b1d2171c3e575ec96f986eb6c3360c00",
+    "output_ch_sha256": "f649c5ba36507740c2cd4e8df4d5a5d0914259574af2a3f9d2ded3db891e3144",
+    "translation_time": 0.009510040283203125,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Pataloma cangra.",
+    "input_ch": "他們結婚了。",
+    "pseudo_input_ch": "他們結婚了。",
+    "output_indig_sha256": "7d3d441a1d1e733f5288167202c8375fe7502f0039646001514ecb8b7894e798",
+    "output_ch_sha256": "775f3b8098f266b896620b6e480365e3a56f7d5fea8e4821dd5e28f4fa0a027a",
+    "translation_time": 3.888204574584961,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Makalitosaay to ko yincomin no i niyaroay.",
+    "input_ch": "大約還有一半的原住民住在部落裡。",
+    "pseudo_input_ch": "大約還有一半的原住民住在部落裡。",
+    "output_indig_sha256": "cecd91fbe61f6347a265550d55bfc4eab6e7c53ecff6df68b8665976a68c9082",
+    "output_ch_sha256": "7eb6322bc1657aa16f2b30cb11b5f5216d105d7cd5a5d1c0238d7d8a68ba4645",
+    "translation_time": 9.971943855285645,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Kareteng koni parad.",
+    "input_ch": "這張桌子很重。",
+    "pseudo_input_ch": "這張桌子很重。",
+    "output_indig_sha256": "4ae8f6c504b6e7fc45c883a8bcf5c24608bd6667d94db7ea41eb0ca336227f8c",
+    "output_ch_sha256": "bcb6c7524912e520693950d0ab9cac76ceebee69a9e2e37fd8f3e4396f9787c9",
+    "translation_time": 4.9539031982421875,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Maan ko tamdaw no loma namo?",
+    "input_ch": "你們家有什麼人？",
+    "pseudo_input_ch": "你們家有什麼人？",
+    "output_indig_sha256": "ed571cf04a980ec06363c1b273aa362576096363079c6729641bb3a4ab4e6eae",
+    "output_ch_sha256": "05a2eecd0dd2241766022d23050ddffeaaf50b218603aa68b2e578df36a708b1",
+    "translation_time": 6.6613311767578125,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "na icowaay kiso ",
+    "input_ch": "你從哪裡來呢",
+    "pseudo_input_ch": "你從哪裡來呢？",
+    "output_indig_sha256": "697bea81ea44f83d894071bf91a5895f826984ad089bafadc9252f8df15f758e",
+    "output_ch_sha256": "62bdc9afb4f969ae8744831a5965edbc1b862934fccc3a61d7825f5ebf666c84",
+    "translation_time": 4.931064605712891,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Mimaan to i lafii?",
+    "input_ch": "深夜要做什麼？",
+    "pseudo_input_ch": "深夜要做什麼？",
+    "output_indig_sha256": "b4a125273adbe90dc43f7d00085f1ad5b4ed7301b9a7a6e6dc9efea36425d683",
+    "output_ch_sha256": "dc09da7e64a1de3461f1eebbc2492c2201fcc2434a3a629594b343fe9d878b01",
+    "translation_time": 4.763774633407593,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Madoka’, maremes ko tosor ako.",
+    "input_ch": "我的膝蓋受傷、流血。",
+    "pseudo_input_ch": "我的膝蓋受傷、流血。",
+    "output_indig_sha256": "d2a09296575404c610a28debb14b52926f054543f5f10de7491e5e98ac393c02",
+    "output_ch_sha256": "49ae8da53690bada63ecb294f67e204e52abe01f4bed619cbff4e5a550c80985",
+    "translation_time": 5.781627178192139,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Matolo kako.",
+    "input_ch": "我跌倒了。",
+    "pseudo_input_ch": "我跌倒了",
+    "output_indig_sha256": "d2a09296575404c610a28debb14b52926f054543f5f10de7491e5e98ac393c02",
+    "output_ch_sha256": "49ae8da53690bada63ecb294f67e204e52abe01f4bed619cbff4e5a550c80985",
+    "translation_time": 5.024218797683716,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Makapahay ko adipangpang saw?",
+    "input_ch": "蝴蝶美麗嗎？",
+    "pseudo_input_ch": "蝴蝶美麗嗎？",
+    "output_indig_sha256": "10442a0d42716529fec73116783946ae4676c25bdf79bb6304e3f6ba11fc0fb5",
+    "output_ch_sha256": "35c91527d39467ef88c70bd960dd6cc016564939e74a2910e7e51cd139e04333",
+    "translation_time": 5.098945379257202,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "ma’oraday no hatini haw?",
+    "input_ch": "現在到了嗎？",
+    "pseudo_input_ch": "現在好了嗎？",
+    "output_indig_sha256": "c6bf42e46e67480ba8a2d5451113160eab29d881464c3618c35a6c677ef71e60",
+    "output_ch_sha256": "4cad7043af52d00c4c414113e76a3adf6550444e44e46db04b7eabea61e8d5e8",
+    "translation_time": 6.0825769901275635,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Tataak ko tapelik",
+    "input_ch": "海浪很大。",
+    "pseudo_input_ch": "海浪很大。",
+    "output_indig_sha256": "8b606ab2bcd123f4370bd64d5af71736701b701b2e3260bf55e77b0fb216d291",
+    "output_ch_sha256": "2c5fc7c40beeeb61806c0911667e1394e66e44e996641d4261c1d9b028552413",
+    "translation_time": 5.5550572872161865,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "amanen ko mangohed.",
+    "input_ch": "蛀牙了",
+    "pseudo_input_ch": "蛀牙。",
+    "output_indig_sha256": "dc5ab134c2e7c5e5dd848d8937021bc387d2b2185dc9ace0f7b12ad4d807ecc2",
+    "output_ch_sha256": "582cb462617ee03ec69467a3d27218af4583b45bf7c01f0305bdec0af76e19be",
+    "translation_time": 4.73418664932251,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "pataloma a sakingodo",
+    "input_ch": "婚禮禮儀",
+    "pseudo_input_ch": "婚禮儀式",
+    "output_indig_sha256": "f8f6794ea8050d03c8b4c59acbbfbd3e145fe22a98cd628feec4d456d2d72798",
+    "output_ch_sha256": "2746ffc02628631467a827981e65f261ea5bb937a02522e2e86a254af205cda0",
+    "translation_time": 4.494059801101685,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Mamaan kiso?",
+    "input_ch": "你怎麼了。",
+    "pseudo_input_ch": "你怎麼了？",
+    "output_indig_sha256": "47009dc6b1f2d2cdea9e218255abe1596d4524f734f4fd17bcf05c0737d6d06f",
+    "output_ch_sha256": "9c334d8b304f881d68871578c47d3f231f624c0cb2b347cb368e8140564af658",
+    "translation_time": 0.009243011474609375,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Maro ko faki i tokayay haw?",
+    "input_ch": "舅舅在都市嗎?",
+    "pseudo_input_ch": "舅舅在都市住嗎？",
+    "output_indig_sha256": "cffd2420ea8411c013475ba452d1183e6322bafd6ddd35705a5cca91c0aa4108",
+    "output_ch_sha256": "0e55905e018dbff7c46a4c3e4c87ec76a707c385ec122afbad60e251a3bc46b1",
+    "translation_time": 8.29468297958374,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "O singsi kako.",
+    "input_ch": "我是老師。",
+    "pseudo_input_ch": "我是老師。",
+    "output_indig_sha256": "a910361b37da1bf78e7a412332575aa8cdf21a9d02503c4281d97cc9490fd0d9",
+    "output_ch_sha256": "7ba9112df64e3773315c919cb40822192756da9630af3c49b01474a457d2af80",
+    "translation_time": 3.9508612155914307,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "O maan niyaro kora?",
+    "input_ch": "那是什麼部落？",
+    "pseudo_input_ch": "那是什麼部落？",
+    "output_indig_sha256": "1616918cb02fb844b2b7aa4ea501c616d84110d620bc2115132c7ace2a147385",
+    "output_ch_sha256": "140c299f578e9f784a378f8c3a0f160d36f2bb8eea3a3feae5aee5c1a6f7ed50",
+    "translation_time": 5.890721797943115,
+    "translation_cost": 0.006003
+  },
+  {
+    "input_indig": "Masamaan ko romi’ad anini?",
+    "input_ch": "今天天氣如何？",
+    "pseudo_input_ch": "今天天氣如何呀？",
+    "output_indig_sha256": "32194a3310b17c2aff8b428dee08856618e2d16c4d052517281b313ed977d7d7",
+    "output_ch_sha256": "a4297bd9b21fe3abd300592393dc4d5615718cfc6865aeb2460d31e7064e81d0",
+    "translation_time": 4.52848482131958,
+    "translation_cost": 0.050259
+  },
+  {
+    "input_indig": "Mitilid to rci mangaay a hatatanam to tilid.",
+    "input_ch": "寫字的同時還能練習寫字。",
+    "pseudo_input_ch": "寫日記的同時還能練習寫字。",
+    "output_indig_sha256": "739bcae9d8453683af6006102de916025c7f0d9da534cd5fa8302fbd49427048",
+    "output_ch_sha256": "9dc0262c310dd1beee78b169cb57753cd83ae4a59be753f470e2d544ba3ee06a",
+    "translation_time": 7.939483404159546,
+    "translation_cost": 0.120414
+  },
+  {
+    "input_indig": "O maan ko pilifet",
+    "input_ch": "什麼考驗？",
+    "pseudo_input_ch": "考驗是什麼？",
+    "output_indig_sha256": "6be9523aeca8f8b18d8975f63bcfcfda07c7171b25088043cac3493d8803381e",
+    "output_ch_sha256": "5ce6e3e885aa8142c32dba16db05bedfbdb8f6149a4973e29a363e006e053d26",
+    "translation_time": 5.2470269203186035,
+    "translation_cost": 0.048624
+  },
+  {
+    "input_indig": "Ira ho kiso no longoc misaicel saw?",
+    "input_ch": "你還有需要努力的嗎？",
+    "pseudo_input_ch": "你還要努力嗎？",
+    "output_indig_sha256": "8c4fa859bc1ee1636b60a51e2c515938042d3c597f2d33dedbb347af28dc4f20",
+    "output_ch_sha256": "250720647f6b6edcc1d5e31fb9e8da177ac4af29b11e15028ed3af381d8598f8",
+    "translation_time": 6.362352132797241,
+    "translation_cost": 0.07074
+  },
+  {
+    "input_indig": "I cowaay ko mingataay to pikalican to cieying a Paliding.",
+    "input_ch": "離這裡最近的捷運站在哪裡?",
+    "pseudo_input_ch": "離這裡最近的捷運站在哪裡?",
+    "output_indig_sha256": "267fb379358f72f1b582b44bfa309f48cec08fe5bbabe975951b292937acdbc3",
+    "output_ch_sha256": "cba80fcc1f3282b9470fe5bbc580c4a498b5c078c2a172a2a0d182d4d8062937",
+    "translation_time": 0.0020160675048828125,
+    "translation_cost": 0
+  },
+  {
+    "input_indig": "Ira ko heci no losay i pin-syang?",
+    "input_ch": "冰箱裡有水果。",
+    "pseudo_input_ch": "冰箱裡有水果嗎？",
+    "output_indig_sha256": "49e73fa72badbf8a41ff4679f8e9a440d185d898428b34b19d56ada059675da9",
+    "output_ch_sha256": "baaa9e4ba2bc26a4ad04968983c3ab96772ad4680dda582169bb57b635c2c2b7",
+    "translation_time": 6.6628336906433105,
+    "translation_cost": 0.10131
+  },
+  {
+    "input_indig": "Maolah to kaedahay?",
+    "input_ch": "喜歡辣的。",
+    "pseudo_input_ch": "喜歡辣的嗎？",
+    "output_indig_sha256": "29bd2ecf84dc12a560363d084cb1dd7bf1314f9a8baa2f338e1a0d8dcba405b4",
+    "output_ch_sha256": "459b937509554f235fef05273e15ee97ebcfe70bfdd4dad7559d2e5df22bcd29",
+    "translation_time": 5.848418951034546,
+    "translation_cost": 0.005451
+  },
+  {
+    "input_indig": "O maan ko kaolahan iso a komaen to heci no losay?",
+    "input_ch": "你喜歡吃什麼水果？",
+    "pseudo_input_ch": "你喜歡吃什麼水果？",
+    "output_indig_sha256": "9a13f875bac53eb3baa78e1f5176ad41dd7069a280501a1d80384938c521c054",
+    "output_ch_sha256": "62eca985f15d4eb284f04412c47c9cf6f7901d7af045d0e8f12a231fa210f740",
+    "translation_time": 9.630672931671143,
+    "translation_cost": 0.143613
+  },
+  {
+    "input_indig": "O miacaan iso koni?",
+    "input_ch": "這是你買的嗎？",
+    "pseudo_input_ch": "這是你買的嗎？",
+    "output_indig_sha256": "be7aba035189aecb9767ccf08f92d4cdcc9a39a60f2a4e5bce0bf07e3d974eca",
+    "output_ch_sha256": "23b08d6d9d6b32d6f4752b6b4442a32cf188163dd476be1667b0e2fe7eea0276",
+    "translation_time": 5.914407968521118,
+    "translation_cost": 0.060333
+  },
+  {
+    "input_indig": "Pina ko aca nona koni?",
+    "input_ch": "多少錢？",
+    "pseudo_input_ch": "這個多少錢？",
+    "output_indig_sha256": "5eabbb89a17b192e788f37ff8d41b55c44096239c456c0164d74ea20f7bc1019",
+    "output_ch_sha256": "56c0eb21044b8d74f3ac98d3df81a806fc937614d72427ede73c2d93dc790cc5",
+    "translation_time": 7.2687132358551025,
+    "translation_cost": 0.08568
+  },
+  {
+    "input_indig": "Ira ko paaca to lingko itini saw?",
+    "input_ch": "這裡有賣蘋果嗎？",
+    "pseudo_input_ch": "這裡有賣蘋果嗎？",
+    "output_indig_sha256": "944ac0936a661f8bbb67742205fe63d0afba233d76101c7c294fb2f769b0fa7f",
+    "output_ch_sha256": "c983f472a35ff00081458b68237d22464b40e0bae65d91aa744ff1afa7302611",
+    "translation_time": 5.700639486312866,
+    "translation_cost": 0.053955
+  },
+  {
+    "input_indig": "I sakacowa kiso a matoas?",
+    "input_ch": "你在哪裡長大？",
+    "pseudo_input_ch": "你年老的時候在哪裡？",
+    "output_indig_sha256": "8f14233d2c35013bddefcdc81e463552478d86f563449a08bc66963469edb23b",
+    "output_ch_sha256": "aea15bb75aa64b465e297c568c5bee4312d04920df6cebc31ac71320789eeff8",
+    "translation_time": 4.44130802154541,
+    "translation_cost": 0.052131
+  },
+  {
+    "input_indig": "Malacecay tayra kita i falohay loma no kafi !",
+    "input_ch": "讓我們一起去新的咖啡店吧！",
+    "pseudo_input_ch": "讓我們一起去新的咖啡屋吧！",
+    "output_indig_sha256": "b592e9d82871e0376a16951eafbf8fff3e20926014b2493b04e1cee9ec2fe651",
+    "output_ch_sha256": "8b77c17c87c8163f188328fb9d460680b945acb9172b296c9185a9eec97523e0",
+    "translation_time": 8.47940969467163,
+    "translation_cost": 0.119541
+  },
+  {
+    "input_indig": "O Atayal kamo haw?",
+    "input_ch": "你們是泰雅族嗎？",
+    "pseudo_input_ch": "你們是泰雅族嗎？",
+    "output_indig_sha256": "c4a1b5b35af41896a69fefe2febffe1fdf4ec09741ddc66c54c869dad1a1fc20",
+    "output_ch_sha256": "bcabc41e5f939ea64a9f8b415871cedebb9bd80250bf2f6651804f33a2b2986c",
+    "translation_time": 6.408532381057739,
+    "translation_cost": 0.062559
+  },
+  {
+    "input_indig": "Papina ko siri ni Kolas?",
+    "input_ch": "Kolas有幾隻羊？",
+    "pseudo_input_ch": "Kolas有幾隻羊？",
+    "output_indig_sha256": "a1e1401d1551a88431e77ddff44d338043e34bb7755117f7e20c01192b9c753d",
+    "output_ch_sha256": "3a84e9f184698fba4ca8f55e09e83c5f5f1a6f1c586a5ed8d275eab0cfc552d6",
+    "translation_time": 6.26252818107605,
+    "translation_cost": 0.084087
+  },
+  {
+    "input_indig": "Romiamiad saheto midipot ci ina to kami, tato caay ka lahoday.",
+    "input_ch": "媽媽每天都照顧我們，一點也不輕鬆。",
+    "pseudo_input_ch": "媽媽每天都照顧我們，一點也不輕鬆。",
+    "output_indig_sha256": "00d74169dbedacf12d67b446196e9cd79d504a32ceba1531e8f483e324c7cd27",
+    "output_ch_sha256": "f2db07c2bb1f21e21f9bf0bf7dc146d0b6d73cb3da4f667714b2e4686d386299",
+    "translation_time": 6.225430250167847,
+    "translation_cost": 0.073617
+  },
+  {
+    "input_indig": "Maolah kiso tanamen tona kaedahay?",
+    "input_ch": "你要試試看這個辣的嗎？",
+    "pseudo_input_ch": "你要不要試試看這個辣的？",
+    "output_indig_sha256": "29bd2ecf84dc12a560363d084cb1dd7bf1314f9a8baa2f338e1a0d8dcba405b4",
+    "output_ch_sha256": "459b937509554f235fef05273e15ee97ebcfe70bfdd4dad7559d2e5df22bcd29",
+    "translation_time": 6.424175262451172,
+    "translation_cost": 0.005346
+  },
+  {
+    "input_indig": "Icowa cangra anini?",
+    "input_ch": "他們現在在哪裡？",
+    "pseudo_input_ch": "他們現在在哪裡？",
+    "output_indig_sha256": "21e8c89d8cf8ef90fe49d6cc4eb762df61aa1361737e529b796aea4d68730afb",
+    "output_ch_sha256": "cd00610e5a12f1e258b9841f7ee20c2a7caf945265ca71b51522a09de2cba45c",
+    "translation_time": 5.87349534034729,
+    "translation_cost": 0.005391
+  }
+]
