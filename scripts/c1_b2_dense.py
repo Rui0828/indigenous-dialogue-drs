@@ -11,6 +11,8 @@ Settings (R3-3 core ablation: same multilingual model, indig directly vs ch pivo
   me5_indig        : mE5-large, indig index, query=input_indig   <- C1 direct
   me5_ch_pseudo    : mE5-large, ch index, query=pseudo_input_ch  <- control (pivot, same model)
   mbert_indig      : mBERT mean-pool, indig index, query=input_indig <- C1 direct
+  mbert_ch_pseudo  : mBERT mean-pool, ch index, query=pseudo_input_ch <- control (pivot, same model)
+  bgem3_indig      : BGE-M3, indig index, query=input_indig       <- BGE-M3 applied directly (no pivot)
 
 Usage: uv run python c1_b2_dense.py [setting_name ...]  (runs all if none given)
 Each setting is written to results/c1_b2_dense.json as soon as it finishes.
@@ -34,6 +36,8 @@ SETTINGS = {
     "me5_indig":       ("intfloat/multilingual-e5-large", "indig", "input_indig", "e5"),
     "me5_ch_pseudo":   ("intfloat/multilingual-e5-large", "ch", "pseudo_input_ch", "e5"),
     "mbert_indig":     ("bert-base-multilingual-cased", "indig", "input_indig", "mbert"),
+    "mbert_ch_pseudo": ("bert-base-multilingual-cased", "ch", "pseudo_input_ch", "mbert"),
+    "bgem3_indig":     ("BAAI/bge-m3", "indig", "input_indig", "st"),
 }
 
 
