@@ -7,8 +7,8 @@ klokah and then reconstruct the full D_eval.
 
 ## Step 1 — Obtain the dialogue corpus from klokah
 
-The corpora come from the **Indigenous E-Learning Park (klokah)**, <https://web.klokah.tw/>
-(situational-dialogue module). For the terms of use, refer to klokah's site (see `../DATA_NOTICE.md`).
+The corpora come from the **Indigenous E-Learning Park (klokah)**, <https://web.klokah.tw/>.
+For the terms of use, refer to klokah's site (see [`../DATA_NOTICE.md`](../DATA_NOTICE.md)).
 
 Produce, for each language, a dialogue file with this structure:
 
