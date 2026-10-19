@@ -14,11 +14,11 @@ Languages: **CAA** Coastal Amis · **DDS** Duda Seediq · **NSA** Southern Amis 
 
 En-Te Chang, Chen-Jui Yu, and Yao-Chung Fan. 2026. **An LLM-Assisted Framework for Response
 Selection in Low-Resource Language Dialogue: A Case Study on Taiwan Indigenous Languages.**
-*ACM Transactions on Asian and Low-Resource Language Information Processing* (Just Accepted).
-DOI: <https://doi.org/10.1145/3845610>
+*ACM Transactions on Asian and Low-Resource Language Information Processing* 25, 10,
+Article 86 (October 2026), 22 pages. DOI: <https://doi.org/10.1145/3845610>
 
 Open access under CC BY 4.0. Received 09 December 2025, revised 17 June 2026, accepted
-22 August 2026, online 14 September 2026.
+22 August 2026, published 10 October 2026.
 
 ## Data
 
@@ -95,21 +95,23 @@ attribution and licensing terms in [`DATA_NOTICE.md`](DATA_NOTICE.md).
 
 ```bibtex
 @article{chang2026llm,
-  author    = {Chang, En-Te and Yu, Chen-Jui and Fan, Yao-Chung},
-  title     = {An LLM-Assisted Framework for Response Selection in Low-Resource Language Dialogue: A Case Study on Taiwan Indigenous Languages},
-  journal   = {ACM Transactions on Asian and Low-Resource Language Information Processing},
-  publisher = {Association for Computing Machinery},
-  address   = {New York, NY, USA},
-  year      = {2026},
-  issn      = {2375-4702},
-  doi       = {10.1145/3845610},
-  url       = {https://doi.org/10.1145/3845610},
-  note      = {Just Accepted}
+  author     = {Chang, En-Te and Yu, Chen-Jui and Fan, Yao-Chung},
+  title      = {An LLM-Assisted Framework for Response Selection in Low-Resource Language Dialogue: A Case Study on Taiwan Indigenous Languages},
+  journal    = {ACM Transactions on Asian and Low-Resource Language Information Processing},
+  publisher  = {Association for Computing Machinery},
+  address    = {New York, NY, USA},
+  volume     = {25},
+  number     = {10},
+  articleno  = {86},
+  numpages   = {22},
+  year       = {2026},
+  month      = oct,
+  issue_date = {October 2026},
+  issn       = {2375-4699},
+  doi        = {10.1145/3845610},
+  url        = {https://doi.org/10.1145/3845610}
 }
 ```
-
-The article is in ACM's *Just Accepted* stage, so volume, issue, and page numbers are not yet
-assigned. Re-export the citation from the ACM Digital Library once the version of record appears.
 
 ## License
 
